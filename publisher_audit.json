@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-19T21:30:30.354657+00:00",
+  "checked_at": "2026-12-20T04:41:08.885771+00:00",
   "configured_total": 200,
-  "observed_in_rss_total": 127,
-  "not_observed_total": 73,
+  "observed_in_rss_total": 126,
+  "not_observed_total": 74,
   "direct_feed_domains": [
     "prothomalo.com",
     "thedailystar.net",
@@ -16,7 +16,7 @@
     {
       "domain": "bdnews24.com",
       "status": "seen_in_rss",
-      "article_count": 172,
+      "article_count": 190,
       "sample_articles": [
         {
           "title": "Rape and murder trial - bdnews24.com",
@@ -38,7 +38,7 @@
     {
       "domain": "thedailystar.net",
       "status": "seen_in_rss",
-      "article_count": 153,
+      "article_count": 150,
       "sample_articles": [
         {
           "title": "6 killed in clashes between Awami League, law enforcers in Gopalganj and Madaripur - The Daily Star",
@@ -60,51 +60,51 @@
     {
       "domain": "prothomalo.com",
       "status": "seen_in_rss",
-      "article_count": 435,
+      "article_count": 470,
       "sample_articles": [
         {
-          "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
-          "link": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
-          "published": "2026-12-19T19:52:59+00:00"
+          "title": "নামাজে অলসতা কেন আসে, দূর হবে কীভাবে",
+          "link": "https://www.prothomalo.com/religion/islam/k7ixuy2ndr",
+          "published": "2026-12-20T04:31:08+00:00"
         },
         {
-          "title": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
-          "link": "https://www.prothomalo.com/bangladesh/6iiyh6se0s",
-          "published": "2026-12-19T19:47:30+00:00"
+          "title": "ঘনিষ্ঠ দৃশ্য নিখুঁত করতে বারবার শট দিয়েছিলেন, জানালেন নায়িকা",
+          "link": "https://www.prothomalo.com/entertainment/bollywood/1zsn0khsy3",
+          "published": "2026-12-20T04:30:00+00:00"
         },
         {
-          "title": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
-          "link": "https://www.prothomalo.com/bangladesh/yrkykn5nlj",
-          "published": "2026-12-19T19:33:20+00:00"
+          "title": "সহিংসতা: কঠোর হওয়ার সিদ্ধান্ত সরকারের",
+          "link": "https://www.prothomalo.com/bangladesh/shinstaa-ktthor-hoyyaar-siddhaant-srkaarer",
+          "published": "2026-12-20T04:17:56+00:00"
         }
       ]
     },
     {
       "domain": "tbsnews.net",
       "status": "seen_in_rss",
-      "article_count": 224,
+      "article_count": 249,
       "sample_articles": [
         {
-          "title": "Nasa astronaut captures Bangladesh's rivers shimmering like silver from space",
-          "link": "https://www.tbsnews.net/bangladesh/nasa-astronaut-captures-bangladeshs-rivers-shimmering-silver-space-1637821",
-          "published": "2026-12-19T20:00:00+00:00"
+          "title": "135 BGB platoons deployed across Gopalganj, 10 other districts to maintain law and order",
+          "link": "https://www.tbsnews.net/bangladesh/135-bgb-platoons-deployed-across-gopalganj-10-other-districts-maintain-law-and-order",
+          "published": "2026-12-20T04:05:00+00:00"
         },
         {
-          "title": "Gill, Kohli smash records as India clinch ODI series against Sri Lanka",
-          "link": "https://www.tbsnews.net/sports/gill-kohli-smash-records-india-clinch-odi-series-against-sri-lanka-1637811",
-          "published": "2026-12-19T19:30:00+00:00"
+          "title": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
+          "link": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851",
+          "published": "2026-12-20T04:00:00+00:00"
         },
         {
-          "title": "Franchise-based bus service to expand to 23 more routes from 1 January",
-          "link": "https://www.tbsnews.net/bangladesh/transport/franchise-based-bus-service-expand-23-more-routes-1-january-1637806",
-          "published": "2026-12-19T19:15:00+00:00"
+          "title": "At least 8 killed in Gopalganj, Madaripur clashes as Awami League lockdown continues",
+          "link": "https://www.tbsnews.net/bangladesh/least-8-killed-gopalganj-madaripur-clashes-awami-league-lockdown-continues-1637881",
+          "published": "2026-12-20T03:55:00+00:00"
         }
       ]
     },
     {
       "domain": "dhakatribune.com",
       "status": "seen_in_rss",
-      "article_count": 30,
+      "article_count": 16,
       "sample_articles": [
         {
           "title": "Fire breaks out at Grameen Bank branch in Tangail - Dhaka Tribune",
@@ -126,7 +126,7 @@
     {
       "domain": "bssnews.net",
       "status": "seen_in_rss",
-      "article_count": 449,
+      "article_count": 453,
       "sample_articles": [
         {
           "title": "জার্মানিতে কট্টর ডানপন্থী এএফডিকে নিষিদ্ধের সম্ভাবনা যাচাইয়ে উচ্চকক্ষের উদ্যোগ - Bangladesh Sangbad Sangstha (BSS)",
@@ -139,16 +139,16 @@
           "published": "2026-12-16T02:38:00+00:00"
         },
         {
-          "title": "মালদ্বীপের প্রেসিডেন্টের ঢাকা সফর : বাণিজ্য, কর্মসংস্থান ও ভূরাজনীতিতে নতুন সম্ভাবনা | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tYUZIS0RXSlJSdlRycU5PYml4X1U2WUtlRVl0eXBnaHQ3bkZ1cVE2VXdtTFBzZTZsbzV5Y3Zmcm9BYUFxNDl3Tm5tNGNIV3RoLXAwYkpMRmx6Z0FUWld1LU93?oc=5",
-          "published": "2026-12-19T12:33:00+00:00"
+          "title": "শহীদ বুদ্ধিজীবীদের প্রতি প্রধানমন্ত্রীর শ্রদ্ধা নিবেদন | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rcVJNbGRhTEJyallRaHJhTjN0UXdSYWlIRjFqNTdwZmp4eGd1MF9XRFVjXzE3emM1emhVUnFEOVlIZXZyNThBaDR3bzUzSkZaX3lTS0s0SnBXRHhi?oc=5",
+          "published": "2026-12-14T02:23:00+00:00"
         }
       ]
     },
     {
       "domain": "dhakapost.com",
       "status": "seen_in_rss",
-      "article_count": 144,
+      "article_count": 149,
       "sample_articles": [
         {
           "title": "সংকট, সংস্কার আর আস্থার লড়াইয়ে কাটলো ব্যাংকিং খাতের বছর - dhakapost.com",
@@ -161,60 +161,60 @@
           "published": "2026-12-17T07:05:04+00:00"
         },
         {
-          "title": "বিশ্বরেকর্ড গড়ে জিততে প্রোটিয়াদের দরকার ৩৯১, ইংলিশদের ৮ উইকেট - dhakapost.com",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XMTd6SmpMYUdlaE1nd184SGo5MHJEdnU1NVc5NTEyWFN2dGU4Tnc4UWFZTnRSS3U5SzRNeEo0VGMyVV9IX0tuZjNodVNtcWYz?oc=5",
-          "published": "2026-12-19T16:56:47+00:00"
+          "title": "হালান্ডের জোড়া গোল, জয়খরা কাটাল ম্যানসিটি - dhakapost.com",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZTGFuTU5Bb2c4WGdObDc3cVYtVThOLW5QZXVSREV5V2hoaXo5UDdMR2pOSUlfZG9yT0JqblRjTUl0SDZ4WGJ1M3UyaFpXR0tI?oc=5",
+          "published": "2026-12-20T02:00:21+00:00"
         }
       ]
     },
     {
       "domain": "jagonews24.com",
       "status": "seen_in_rss",
-      "article_count": 243,
+      "article_count": 237,
       "sample_articles": [
+        {
+          "title": "দলের চেয়ে দেশ বড়, ঐক্যবদ্ধভাবে কাজ করতে হবে: মীর হেলাল - Jagonews24",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RaDl1VzZGSVhUQ0FPbG56akdhcWVVeW1LN0tFWmlVWnNldjRwcEtZbXZpaDJjVGR1X2U1bTZRVlVPb3hzVnJVQjg1QTE3LURwbUlwM2FHQmpQSEpY?oc=5",
+          "published": "2026-12-19T12:38:00+00:00"
+        },
         {
           "title": "ইউপি নির্বাচনে দলীয় সমর্থন দেওয়া ব্যক্তিদের প্রার্থিতা বাতিলের দাবি - Jagonews24",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83OW5CdzNPaHZfYnJsMEYxX2Nvc3lYbV9sTlg5bWZVLW9zUjFybDZJYllzNW1uMGxVaThVVVdBVDRWN0M5VW9GQ2duMVBUQ3dUV0ZNTTRKSjJFd016?oc=5",
           "published": "2026-12-16T17:49:00+00:00"
         },
         {
-          "title": "সুদের হার বাড়িয়ে ৩১ বছরের মধ্যে সর্বোচ্চ করলো জাপান - Jagonews24",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qSXFDUG1NRmJ6NHNXRHNZc1pVT2NUWkpuaEVHYlNydmh5MU9sb3VvbHJYS1lwMGxjLTZSaUJzR29fOTZlUmV1ZS1mcERWUUFaVkdlQ2M4Z0pHdGJVUVZEN0FEYw?oc=5",
-          "published": "2026-12-18T07:06:07+00:00"
-        },
-        {
-          "title": "২০ বছরে দেশের শিল্প বাণিজ্য ধ্বংস করা হয়েছে: মন্ত্রী নিতাই - Jagonews24",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZHdsNVBvZWoxNVU5aTNwWVd4MERrTmh6WXF6UXgyYkxTNmhkOFhYVXdneUk3TnhWX1VQaFBYNWNWT3BrZEFER0ZCODVBLU9DTkJhUEx4LXFRWFE?oc=5",
-          "published": "2026-12-18T11:36:26+00:00"
+          "title": "সরকারের বিরুদ্ধে অপপ্রচার রুখতে ঐক্যবদ্ধ হওয়ার আহ্বান প্রধানমন্ত্রীর - Jagonews24",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUmM1Yk8zMmE4RFJocTVMcU50ZUpWOHhNS0xvbHg2U3phVk5PaG00OXZsc2NFYUJDMTZ0Zk84U1FlSDVxaUFCYmsyZ083Mm95Zi1HbEg1X0JDYWU3?oc=5",
+          "published": "2026-12-15T15:11:30+00:00"
         }
       ]
     },
     {
       "domain": "banglanews24.com",
       "status": "seen_in_rss",
-      "article_count": 106,
+      "article_count": 110,
       "sample_articles": [
+        {
+          "title": "পদ্মা ব্যাংকের পর্ষদ বিলুপ্ত, দায়িত্বে কেন্দ্রীয় ব্যাংকের প্রশাসক - Banglanews24",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCcTdVTmVwcTAtVjYtaHZSX0NGSjBUM2oxVjFuV3VaLThWa3cwcENwdk9uMlVPSTFuajZGS3NfOFltNV9UelZKSHNia2NLUWhOMHRXcHlTNjM1UVdLdVVuLUNqSksxTlpSVU5CQmxqUlZYdXZqRGhwMXZtUQ?oc=5",
+          "published": "2026-12-19T00:37:13+00:00"
+        },
+        {
+          "title": "রোনালদোর গোল আসলে ৯৯১, নাকি ৯৯৬? - Banglanews24",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nek56NGswWWJrOW11VWtnTlZISHVGNXo3LWJvVFU1cGY5WFMtQV9iay15UkNpYzFDWkRaVUsxa0ZpVDBLN2NnbDNXNHZURGdXSXY0VjFPTklpWWVENmswa3Zkai1fdUt2SHJ3?oc=5",
+          "published": "2026-12-19T13:38:04+00:00"
+        },
         {
           "title": "আন্তর্জাতিক ক্রিকেটকে বিদায় জানালেন জিম্বাবুয়ের সাবেক অধিনায়ক - Banglanews24",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wMFJnM1lYT0dIaUx3al84M3RST1lXRk50cjlMNU9VTkhwRVc3T0U1aHNDSEt0T0FPa1hEaW94czNfeWk0QW1IdDVqRFd5WnBTbHNPM2I1akpxSTVyem1RdTVWaWdvaXBkbE5r?oc=5",
           "published": "2026-12-19T16:04:00+00:00"
-        },
-        {
-          "title": "ফাঁদ - Banglanews24",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50akRJY2k1SUowZXF0T2ZJOHNEUTBEa19BQUpRWVV2UFJMU3ZYSjQySW9PanhzQXItRkVsbG5GYXRCY0VDRHQ0YnpBUHJYVi0x?oc=5",
-          "published": "2026-12-19T15:44:30+00:00"
-        },
-        {
-          "title": "মৌসুমী - Banglanews24",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iclAycUhtODZYM3VZOW9oVlZHQWRBT2EyMEtER2EwYl82TmZQbXBIYmsxV1Q2U2ZDZHJxY3I1OFlhRkM0dVQ3M2k1elV4RWdL?oc=5",
-          "published": "2026-12-19T15:42:10+00:00"
         }
       ]
     },
     {
       "domain": "samakal.com",
       "status": "seen_in_rss",
-      "article_count": 146,
+      "article_count": 156,
       "sample_articles": [
         {
           "title": "নির্বাচনের শর্ত পালনে পিছিয়ে রাজনৈতিক দলগুলো - SAMAKAL",
@@ -227,31 +227,31 @@
           "published": "2026-12-18T03:19:56+00:00"
         },
         {
-          "title": "আওয়ামী লীগ নিয়ে বিএনপির অস্বস্তি - SAMAKAL",
-          "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOUmhQR0lFR1lNbEFhdHNKUGM5NHJ1NG93azVaNlBoQTQ1NXVWMERSeTBoVk5vVUgySHZYaWt6ZnFqdEdVQ2pLOGtOdFpHX0FpNk9MX3pPVW82aFZYdWFwRWF4Z1pxOFZ1VUFpNHZzekhMcnhsMDMtMlEtbzlJVUxyMzI1MWNnOGRmdklEUFN1OWt4VnpGTDRVcld6MGRuYlFkZDhoS0pRQzRBU0VVc0dxTndYS2gxM0cxWkN5N0pNb2l1bjBQNU1KRWdydDBOZG9UWEthMFFRR2VFaHJrTi1jU2plZ2ppVzA1YWVhajQ3V0xHZjZTVTVKMFBsZWhIRnpMZVc5NDk5djQyMGpUNUYwcmJvMUN3UHVtWlFYQXRsV2V1dHR3VFpVUjVySVpEYjFtb3pVb20wVlZmUFh3MGZHVTBFdUg4eUczaGgyU2RDMld5Mmg3czJycVl5Z1pLeEZxX0J2aUNQZkVBeDZCd0RxUVNWUTJycVpLbTBCeXFVaGMwQUZJTDBTY1NSblFnWkxFZlFtWVdrQkpFbVRablVtM2Nka2gtSWdCaVB3?oc=5",
-          "published": "2026-12-17T01:45:00+00:00"
+          "title": "দর কম দেখিয়ে আমদানি হচ্ছে ফল ও মসলা - SAMAKAL",
+          "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQR28yaWctUFp4dTE5dTNGOHFWUEdIOWhsajUxZWdTZndBYUp4eTVZRTNPbXRuOHpkZnd5NVRiNjhkMEVqYW1KcnFOc1Y0TEVSTTRodmlzX29DcFI3QmN4alNFdkJDN09wdm85X3M3N2tsaU1sc3NhWGlYeE10VG5IaS1pb2otZjZadTdqemRiaUFnZk9LOFNYR3FPQlBtejNwMVRycUFQQzVqT0lpcHZvaUtSVHFhSW5heDYyeDRpRUt3UFFWekxRUlBIZnBhLTk5Yzg4bmdnRHZKbGtOUE4xSmczRE9kS3psUXQta2F2NGRaWVVUU1NWYjgyQzI3dDEzT3N5NGhFNElEMjFBeFd6MnRRbzRibFRXYzN3cnBZakVTcE8xaE8tY2ZBcF9wQjZicEx0TUlKNElIa0o5cU1MdTVCNGlLaXkwalBVZGphSEJpVktTemc3N0xRbl9ha3VmOFpxNm50cjliMW5FeEs5dTF2STdYTXA0NDUyWl8yT2lzdGJXbFJkRnRFSGZ0YUltaW9zRjlYWHBWN0Z3SWZRdE1RTkFOUkx0WE5UbGZNeGZQV01HNVVEZg?oc=5",
+          "published": "2026-12-17T02:47:00+00:00"
         }
       ]
     },
     {
       "domain": "jamuna.tv",
       "status": "seen_in_rss",
-      "article_count": 117,
+      "article_count": 116,
       "sample_articles": [
         {
-          "title": "যমুনা নিউজ | Latest News Headlines and Bulletin | Jamuna News | 1 AM | 20 December 2026 | Jamuna TV",
-          "link": "https://www.youtube.com/watch?v=QeFq3ymjjjo",
-          "published": "2026-12-19T19:41:34+00:00"
+          "title": "JAMUNA TV LIVE | যমুনা টিভি লাইভ | সরাসরি যমুনা টিভি | LIVE TV | LIVE STREAMING | JAMUNA TV | TV",
+          "link": "https://www.youtube.com/watch?v=csvE-kH-Ybs",
+          "published": "2026-12-20T02:56:30+00:00"
         },
         {
-          "title": "কনকনে ঠান্ডায় বিপর্যস্ত জনজীবন, পৌষের শুরুতেই ১০ জেলায় মৃদু শৈত্যপ্রবাহ l Chuadanga l Jamuna TV",
-          "link": "https://www.youtube.com/watch?v=murEKzS9WFM",
-          "published": "2026-12-19T18:58:52+00:00"
+          "title": "‘শীতার্ত মানুষের পাশে দাঁড়ানো মানুষ হিসেবে দায়িত্ব ও কর্তব্য’ | In The Name Of Allah | Jamuna TV",
+          "link": "https://www.youtube.com/watch?v=XCzyGRKVb-k",
+          "published": "2026-12-20T04:34:21+00:00"
         },
         {
-          "title": "সারাদিনের সব খবর একসাথে | Sob Khobor | News | 12 AM | 20 December 2026 | Jamuna TV",
-          "link": "https://www.youtube.com/watch?v=JeAGKWxti14",
-          "published": "2026-12-19T18:49:59+00:00"
+          "title": "অবশেষে চট্টগ্রামের শীর্ষ সন্ত্রাসী রায়হান গ্রেফতার | Chattagram | News | JamunaTV",
+          "link": "https://www.youtube.com/watch?v=lnWw5UVGx8U",
+          "published": "2026-12-20T04:31:32+00:00"
         }
       ]
     },
@@ -264,7 +264,7 @@
     {
       "domain": "ekattor.tv",
       "status": "seen_in_rss",
-      "article_count": 108,
+      "article_count": 105,
       "sample_articles": [
         {
           "title": "এক পুরুষ আরেক পুরুষকে ধর্ষণ করলে কীভাবে বিচার হবে? - Ekattor Television",
@@ -274,7 +274,7 @@
         {
           "title": "ওরা ১১ জন যে স্কুল থেকে গিয়েছিলেন মুক্তিযুদ্ধে! Video - Ekattor Television",
           "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBXZk9QUlpVX1ZNMFRXWHUzc1ZtcXlZUFVpaVd5V3pTNE9Bb1ZxOHJVZWNPM0c4SUZELXl1QzRxc25sZw?oc=5",
-          "published": "2026-12-19T07:17:10+00:00"
+          "published": "2026-12-19T20:56:16+00:00"
         },
         {
           "title": "প্রধানমন্ত্রীকে একনজর দেখতে দেশের বিভিন্ন প্রান্ত থেকে এসেছেন সাধারণ মানুষ Video - Ekattor Television",
@@ -286,7 +286,7 @@
     {
       "domain": "channel24bd.tv",
       "status": "seen_in_rss",
-      "article_count": 114,
+      "article_count": 105,
       "sample_articles": [
         {
           "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ভারতীয় দল: নাহিদ ইসলাম - Channel 24",
@@ -299,16 +299,16 @@
           "published": "2026-12-19T14:44:00+00:00"
         },
         {
-          "title": "সাকিবকে এনওসি দেয়া না দেয়ার বিষয়টি ক্রিকেট বোর্ডের সিদ্ধান্ত, সরকারের নয়: আমিনুল - Channel 24",
-          "link": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNVDFkX2tkTTBwOUpDb0ZXRUhUbjdiM2RhVHB1Skx1eTZoMU1XaHRiUEdpYjc1aFBjcGNmUEJpOHRzSWVYSUdYc1R2RHZpSmVKWVpXQkJoa3c1Y0hEbHNlOGlGc3VMYTVPQ0RTNkNlUXJxNWFEZzE4cERRZEFXUWtRVUF2SGN6RWNWXzJNc1pYVEVzVC05UDNXcmJ0S2hMUGhYYjdRQ3ViXzJ1TWRfbkMzbkktZVlZMEtNdUpONUw2bTJRdnQzOEhXbjYwWTZRQTZIckRPZXFfbUVkSFdtVHluazFrQU4ySDgxbno3ck5QSl9YZWJpY25wQVpQOURuMHVGWkNpU0tmbTVYQ1VFWEtkcTN0U1VQcVl3aGVBcHhsVndsVWdINThlNTJaTlNUZWFDbnF3THEzVFhTbFktbkVURXZYbHVVNm8wa1RsQ3B5NHFseDFiZlNmOXB5Z2E4SmhnOXVDRnFvZVg1Y2tYaWNGV2ZTRDd0ejU2TzJ1czJvcTZ5bW9vN2xlXzdnZmhEbDdOR0FnN1hPSW9UQW02RVhubVVxM2lqSEZ6UWVuLWNYMHhQMDFSQ3g3SHlnWjRSOHMtZFZ4Rnl0TnB0a29UV2l0YlBDNG94NlZ0RE1nMTJ5eWs1XzdXc0xKTnJ0T2FmT1Z4a0hfLS1vZVIweGJ2R19kMWYwM3FyQVVfZXZ6NE52VWJRWGM4M3VpbkUwZGRKNHVhWEdNSVFudEF5ZWl4eVh3VDZnQllHejY2c3VTQ1djc2xyQjlMbGZyZXNDajJMU1F3TE9QMXBXeFJlY3ZRNjFPQWdqaUIydFh1ejZHTndrRWhxOGlWWjI5QUYwaXRBUE9Cd2c5VmJ0dDJlOEFOOXNjZGRRaVZQSEtXcjBjUTlPRUdxN2djN1dVbmUtazl4am0yVndsYlpWMlN6dlZqQVprVzhRZkhUZjJLOXdFN1Q3MEV0VXlZRm52bnhyZTNnak9sNmtZcjFnOWFkaF9oc0ZhcFl5SHdyTmRqVVp2NG0wTWZ5c3J2QVk3djFFWVc1bXV4b0FDZVpwdldrbFVxZmRjWlVEZ3RUd1JEU3pTTFBpd3ozcHdneWRyMzhOcFNQOEFXbVlIdUlOWUVVMzN5SjVlX0F6bW1uS0FJNEJndURHNVJPSnE3a2E4ZHh1WEl0S3l5ZnNEMWdQZDM4SXE4d01CU2NmTF9tRkNobHp5a0VPa3ZoczlQZ0JWNTduSm1TelQzOVhrd2M1bVAtcW92UlBSSjJjZE5uNVAyaUZOSlZrOFFUUQ?oc=5",
-          "published": "2026-12-19T11:27:42+00:00"
+          "title": "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে গ্রেপ্তার ৪ - Channel 24",
+          "link": "https://news.google.com/rss/articles/CBMi0AdBVV95cUxNdno5NTRLMnowcmxkS1F5Wmd6SVJmQUZLRUNXOS1wWmEtRFhkUG1XeEFjZHA4c3prQUhNVUtILUZLNVo0OTBhcG5ucjY5WnFJVmdGUmFvRm9VMUdzWGk0Q0ZBUlBfMS1tcmpWUDktanhQdzl4aW5wX1lOdkdBM0pnN3pYMTVvRWdnVF9CRnZDLWhaaGxfekh2TDNYTnpwbGc0LWVhT0NoTTdtdGd3VXZkcGV6MGE1ZHhIdm84RkloenlmT1VmUllDaHdaRW8yTV9EOWtSUmNFaXFLdnVCX3VIZ1pOZU1Lc1hBVGU5cXlWaFQweUJzRXN0VkdmaFdGd1RqSGl2QzRLZmhUOHdCRUdrVkZjc2J1ZGtITEx3SXRqQXgzV2kxN3lHMHBLWDZHWEJnZjZ0eEIyVUt4U1JqZnB0SEhiR1cxdVY4d2xTMHkyZ3M3eExhdDZIR0pDS1RFaF9IMTdYenA0V2lGVFFOTTJhM2tzWENJdDFPMVJOTUFVLTlxSktQUHJRUmlQYkJsYjFSYUU1RWRzdkd3a3VJckVDbW1oalpmRDVEU0xMcThGTXhncVFxMlVEZDNlLTl4elJ1dlZEeC1lQmt6TGlMSW5GRTlYcmhqOUxVYXRnM0QxM3AyUWN0cEtsV3J2SUwyc1h6bFNHODdJR3hoZ1p0Uk1XM0Nhbm8wdmNEcndoNGRpV2U1REs3RmZVTDJkcDUzMzJ2MFlUSmRLQ2lPd1N5YS1qYW1IaUNPWW9iMjRSWlBkNGNPSmhubVZLY053bFJoNDRaMlpEQWdFeUozNkRKaXlrcnBvbUtsQlN3bUd1TUpzLV9ycHNUOVJxeUpPNmxpUHdsLXhxbXN6LVVmYnZ5WURPc3l0TWp4SUJBZXNvMDFZWVJpQ0ZEUVNsM3RTcnRVLWFPWGN2U0VvOWtkcmpfY05Nc0JZUWFwREV5OUR0TmhKMms3SkhieUo3X3hMRVB2N3Q3YU5rMGhaekpISlNVNG9rT292Mk1mWEZKSE4zcDhjVUlCRlBockR6QjVycTNBdG4wUl92UFZUNlBmTGMzdkFEZ0U2MUhTcUk0eWFzYXBQNk5CdF9LcEZvSkhDQzJOTUlvYm1LaW11X05rVmRkRzlPcEZza2F3VVBZM19qamJzUVZwZkVwcDFzSm5kdm9INlM2aHlmNUZqYjdHWmdhelJHQ2RYQ2xxOFhONmEzY0hzaVJLSFkzRkZhbHA4eXA2aEtVNmswZjRzS1FZNnN3aHFUa2thc3JQTGI3ZmtONlAxV0JhcTRKTTVFS0hERmdzZVhN?oc=5",
+          "published": "2026-12-19T03:36:00+00:00"
         }
       ]
     },
     {
       "domain": "ntvbd.com",
       "status": "seen_in_rss",
-      "article_count": 87,
+      "article_count": 84,
       "sample_articles": [
         {
           "title": "সমাবেশে প্রধানমন্ত্রীর ভূয়সী প্রশংসা, জামায়াতের এমপির বিরুদ্ধে ব্যবস্থা নেবে দল - Ntvbd",
@@ -316,87 +316,87 @@
           "published": "2026-12-14T08:10:00+00:00"
         },
         {
+          "title": "রোনালদোর হাজার গোলের ‘গিনেস’ রেকর্ড নিয়ে বিতর্ক - Ntvbd",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mVjNnemlpTDd5QVg5M09vc0YtNFFBTXU1UGJORVZuUWRqaDU4N05rTjRGVDlULXp3aG4tRnFObTl3eHhkMjBmZW1uZk0yTFRvMlVv?oc=5",
+          "published": "2026-12-19T11:30:13+00:00"
+        },
+        {
           "title": "এনভিডিয়ার ওপর নির্ভরতা কমাতে নিজস্ব এআই চিপ তৈরির পথে স্পেসএক্স - Ntvbd",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2T2E5ZXl4WlhIcVBjeDZrOUg1S195US1uWDl2ZGVJMXdQUGRDWmQ0TFVYWFhaZkVQSHhkUk96dGpXWkE0U0x0Nm5ZVUsxbzRoeVhEbVNfQ1Vfdw?oc=5",
           "published": "2026-12-17T08:45:00+00:00"
-        },
-        {
-          "title": "বক্স অফিসে শ্রদ্ধার ‘ইথা’র দাপট, সালমানের ‘মাতৃভূমি’র শোচনীয় দশা - Ntvbd",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WZG5Ldm9HT083eTNwZENwNnBham42YzJYR3E2VUZCSE9fMDFRT0x1TGpUeXJRWXZqS1gtZ3E0aGpneHpoUm01enE0R3VEcGlWbldoRkhQTS1UMTFq?oc=5",
-          "published": "2026-12-13T08:40:38+00:00"
         }
       ]
     },
     {
       "domain": "rtvonline.com",
       "status": "seen_in_rss",
-      "article_count": 116,
+      "article_count": 120,
       "sample_articles": [
         {
-          "title": "RTV Bangladesh | Source for the Latest News & Entertainment - RTV News",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RmJUY05JalBGYjJtbzg2NlFBaVNYVFhtZkJwQkR0TC1FdUs2UXItMzk5TG03clpZU0tMMHgtV3J3OXdrYVBQMFZpMHBDU21nTzg5M2Nn?oc=5",
-          "published": "2026-12-16T18:30:32+00:00"
+          "title": "সৃজনশীল অর্থনীতি বিকাশে শিল্পীদের পাশে শিল্প মন্ত্রণালয় ও বিসিক: শিল্পমন্ত্রী - RTV News",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtQzQ1QlZ2Zzc3UUtGbkN2YjBOVk1NeW13amFCcGRGUEQ2bXNaa2tqY3FkdUZPd0RFdW16RW96eHNfZUFUM3NWN3A0WVBxY3lONDl1c1VNS0M?oc=5",
+          "published": "2026-12-18T16:37:02+00:00"
         },
         {
-          "title": "RTV Bangladesh | Source for the Latest News & Entertainment - RTV News",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBES2xGWmJKaUhZR1g4Mlk2bGZBWnFXU2dvQ1Z3MGRja3BNb1pMekpCS2pndE5hdTM1cUgzWVJ3cnVpM0hta2U3UGU5cW5taUZKMS1B?oc=5",
-          "published": "2026-12-16T11:59:53+00:00"
+          "title": "পদ্মা ব্যাংকের পরিচালনা পর্ষদ বিলুপ্ত, প্রশাসক নিয়োগ - RTV News",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwY2NWTDd5VFFnZWRKcUpVOTVRU2FmYTcyR0JYRHl0R1dBRU5JWGZxX0tZYkRuZklmV21sUDdyTktsdkJoS3p2US01aHh3cGtXNExfYW82cFZ4MjZxclhsRg?oc=5",
+          "published": "2026-12-18T16:36:47+00:00"
         },
         {
-          "title": "RTV Bangladesh | Source for the Latest News & Entertainment - RTV News",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tS1BvMmZ5V3BoZHFtdW9PUzBmcXA4NmhSOUhORk9FeHREeTFSRTA0LUxud2pGUkFaTG9JQjdCOE1PamdvNWxNdGVnWExwcGJLc0M3cUplVEs3SER1TVE?oc=5",
-          "published": "2026-12-16T05:48:15+00:00"
+          "title": "রাফিনিয়ার জোড়া গোল, জয় দিয়ে বছর শেষ করল বার্সেলোনা - RTV News",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xTzQwdEVGZ2VPUnNxSy1LX0E5dTBhaE9RQzRjU1JsTmZYSWVtSFFMdWxCN3l2b01TU0xCMXBUWTNUa2NwR2JFUjZUbVpfRDF3eWhCaGpJcw?oc=5",
+          "published": "2026-12-20T02:30:17+00:00"
         }
       ]
     },
     {
       "domain": "jugantor.com",
       "status": "seen_in_rss",
-      "article_count": 175,
+      "article_count": 179,
       "sample_articles": [
+        {
+          "title": "আ.লীগ আর দেশীয় নয় ভারতীয় দল: নাহিদ ইসলাম - Jugantor",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80Wml1SjdKSkV3RW9LTlduWFB0ZFgtOEtUd1IySHVNejZNU1FvTzAwOTNTZG5rZnByZ2tIdVB6NmxqQUhEbFQxZm1IT3NUTlVQdC1fS0RaNA?oc=5",
+          "published": "2026-12-19T23:01:25+00:00"
+        },
         {
           "title": "আওয়ামী লীগ এখন ভারতীয় দল: নাহিদ ইসলাম - Jugantor",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xNnZMU2RwQUdzUWlfLW9XZDRWdmlxaDVLX2tVVHlGbWNsNGJBY3ZqdkFPZFVONlJwaXM0V3F0V1hmZmxPQ2RfS24xaGxUU1loMDVJ?oc=5",
           "published": "2026-12-19T15:25:52+00:00"
         },
         {
-          "title": "২০২৯ সালের মধ্যে ভারতকে মাদকমুক্ত করার অঙ্গীকার অমিত শাহের - Jugantor",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZzhxdVU2TjFYYk5KNUJES0t2QTE0dDFHd083aHZBcEFxWDBoSHB5NUtyYm5jV2o2bzRZc05lV29OTWZIWHFQLXNkcUZLQnc0M3QxektNNnB1QQ?oc=5",
-          "published": "2026-12-19T09:49:10+00:00"
-        },
-        {
-          "title": "জিয়ার মাজারে প্রবেশে বাধার মুখে সোহেল, প্রধানমন্ত্রীকে বললেন—‘ঢুকতে দেয় নাই তো’ - Jugantor",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oVjN6M2hjakNmeVNUYWdnVHUzenJDUlQ1YnRySUNYVjJ0U05DUnh2bi1xcHR2YjRxLWluOWJfVlJob0luaFZTczJwMXhiczFuTm9v?oc=5",
-          "published": "2026-12-19T04:37:28+00:00"
+          "title": "আ.লীগ ভারতের রাজনৈতিক দল, পশ্চিমবঙ্গের নির্বাচনে অংশগ্রহণ করুক: আসিফ মাহমুদ - Jugantor",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pbWV1VkJvYzVTY0hIRUpxaldrak5GMTRTQ1NnVllmbHREZGVwb1pCYWtNbWZocmtoejNFaHV5eXhnZEFfMDBGbmZVMVNSVEFnY2I4?oc=5",
+          "published": "2026-12-16T19:48:54+00:00"
         }
       ]
     },
     {
       "domain": "kalerkantho.com",
       "status": "seen_in_rss",
-      "article_count": 143,
+      "article_count": 142,
       "sample_articles": [
-        {
-          "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ভারতীয় দল : নাহিদ ইসলাম - কালের কণ্ঠ",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05cURwd3RDaUhtTUROc04zUlB1MGhfaFgwdzd5N0xRb19vM0JPck9jV0dhbzRMTENvWUloQ0RFWjFRWjExR0g3azlveXJRbmFHUjI2bkhXRGprQTA4S1VnRFVzRG5IOE1hdXpOdi1CUQ?oc=5",
-          "published": "2026-12-19T16:24:39+00:00"
-        },
-        {
-          "title": "চাকরি কেড়ে নিচ্ছে এআই, তরুণদের আশঙ্কাই কি সত্যি? - কালের কণ্ঠ",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iZG93OS15VUhUNEZPcmx6T1l3U0cxRXI4SWE2cFhiWmFlcEl1Y0J3eHA5dWZGdzN2M3J4Rmo3aDcwVHV2LTJwazNtd0U3TWcwbnozNDhScS05M2VwRmdaQy1OUVJrN2hkV29V?oc=5",
-          "published": "2026-12-19T09:41:36+00:00"
-        },
         {
           "title": "টেকসই অর্থনীতির জন্য ভারী শিল্পের বিকাশ অপরিহার্য : স্পিকার - কালের কণ্ঠ",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JUjNIR3o0cDVvLUx0eVlab1IzeXFxYkRqY3IzLXZESUluenNPdXlGZWVJWVBLU2pfMW9rekt1QVEwempQV3ZQRzRSR1QtaHRjQUZoMHhJLXZvODNmaFE4MzBvSERKeWhPRUJBcXdNSQ?oc=5",
           "published": "2026-12-18T16:08:47+00:00"
+        },
+        {
+          "title": "এক মাসে ৫ হাজার ১৪৭ কোটি টাকা ছাপাল বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQWtFVUcwRHo1N3YxcllzNFVOM0stWUVGTkdKRkNJZWVnVFlQaXFkRGhLMFNCeGdaRU95NGJubElhalZQMEgwNGJPV3d1Z01ndDA2eDhIdW9XRjQ1c0lMdWNkRE8zQVl3aS1hT0VvRQ?oc=5",
+          "published": "2026-12-17T08:26:55+00:00"
+        },
+        {
+          "title": "ফিফা নির্বাচনের আগে আরো বড় ধাক্কা খেলেন ইনফান্তিনো - কালের কণ্ঠ",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HYUQ1QzZkRlBxeTJtSlAzc09xcGxZLWp2czZoZ1ZLcFFUOWQtdllqbVdLODlqeV9aZE5aUDgteVl2Rm1paDNra0VUc042Rnh3Vzk1WXZIZnRSSXpKNXBhdGRiZDNPNkE5SVRZ?oc=5",
+          "published": "2026-12-19T12:57:21+00:00"
         }
       ]
     },
     {
       "domain": "ittefaq.com.bd",
       "status": "seen_in_rss",
-      "article_count": 160,
+      "article_count": 152,
       "sample_articles": [
         {
           "title": "বিরোধী দলের এমপিরা এখন মেম্বারের মতো হয়ে আছেন: আমির হামজা - The Daily Ittefaq",
@@ -418,8 +418,13 @@
     {
       "domain": "dailyinqilab.com",
       "status": "seen_in_rss",
-      "article_count": 129,
+      "article_count": 127,
       "sample_articles": [
+        {
+          "title": "১০ জনের দল নিয়েও বছরের শেষ ম্যাচে বার্সার দাপুটে জয় - দৈনিক ইনকিলাব",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zUEZhREFVamQzZC1Fc1dDZ2xZU2RtY2JuTGdzZ3Y3SVFyb3BHaGp6eUV4Q055YmtNaURaeFR0T3ZzZzlEWDFWN1Zaaml0eWk5YXJJcHlfdWloY3c?oc=5",
+          "published": "2026-12-20T01:32:25+00:00"
+        },
         {
           "title": "যুক্তরাষ্ট্রের কোচ হচ্ছেন মার্তিনেজ - দৈনিক ইনকিলাব",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YTVZqS3lONUxGQl9uWEI2WTBVdTdBUzc4QjF4ZmJjYkk4RFUwZnkwc2c5Q2M0RzlpWllUY0pMeC03dFdUSGxyWW05TnB5QkFpdDZOd0Nha01CcDA?oc=5",
@@ -429,24 +434,14 @@
           "title": "২০২৭ বিশ্বকাপই হতে পারে তাসকিনের শেষ ওয়ানডে টুর্নামেন্ট - দৈনিক ইনকিলাব",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaaGpMdHc4YkFQY04wNFN0VkF4bmJpSU9EU0ZpSkZVV2pPVVZDTXNZUDV1U3RWSjBlaWMyZV9uaE12MDB1MEhiWnVBa0o3ZVRURGktSzBIUE1fQQ?oc=5",
           "published": "2026-12-19T14:44:34+00:00"
-        },
-        {
-          "title": "ম্যানচেস্টার ইউনাইটেডের ইতিহাসে প্রথম নারী কোচ সিলভিয়া তুয়া - দৈনিক ইনকিলাব",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWTJwWFhySE5nSGkwXzR4QWhUb1gtUnlEUGpELXh6Q0N5Q1FJUElzLVJUVnJ0N3dIWnRYa2ZWWmRqTG9rOXdsYTJZY1d5UzlzUkJ4SUxGYzQ1TjQ?oc=5",
-          "published": "2026-12-19T09:22:17+00:00"
         }
       ]
     },
     {
       "domain": "banglatribune.com",
       "status": "seen_in_rss",
-      "article_count": 160,
+      "article_count": 158,
       "sample_articles": [
-        {
-          "title": "আওয়ামী লীগ এখন ইন্ডিয়ান পার্টি, তাদের সহযোগিতায় দেশে ফিরতে চাচ্ছে: নাহিদ ইসলাম - Bangla Tribune",
-          "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQRXkzTG9oTmJFZkMtVEJURHg2MUtaem01bGU1Y3JCUlhCamVMNkNQZWo2VW1SOHlfTW1fMEJ0VkE0dS1pa1NIbmt3RWVUUS1KcW9NS0RrWk1meV9QcWNpSENIZkJNRWxLa3ZGc0JxeUxDV09oYUdyekRjeEtVcVA5bkQ0eEduMnRwZzRpRDIzSTF5VFJXeW5vT21sQ2xwRl9IVTc0UXA4X0VsQ2k2dTFVN3RUZDBSTTRta2VjSzlHYkI5Yk1EWGRDa3dDa3BmX2xib0R6UF9kNV84RzhKaWIyVGl3aVB6aUxWdzZBYm53Y2JBdHIzUjlCV1M4N09NUXBzYlBPM2M2X2NGRzZQRkJmQjJLZURVa0U0M0RqejhlQkhUQTJxNkZWTW1yNWhwTmpUbU1RejNvRzZ6UTRzbW1WTXRHa0lwcC1EYi1fRFktQXVNcFQwRHBWbmowZDdENmFCVXdEVFF4ZWdMM3pyVG1XZjljYmVsSllmdHZqbE9oWS1GSW5rbEVQVDMwc2VMRjBLTk5GUkE2Y3MyVVBnVWZmdHNYVThNTXQxV05lOEk1eXI4Nl9PUTNoTFZGUlR5QjNlRWtCNmlHd3BrZ0pIaHoxdWZ3dlNKZGRpRFEzZzhRVDd1cXdCSWJzOWExbW9ibGpGalE4N1o4d1VnZGV0eGl4MUNpTDRaRFctYi1KQnlra0k4OVlwVXFDNktoZFJUUU5vYXhSTXdDTW1QelFiYnRBZUFYWlRURkVFdFN2SXRXVmVDaTRlREl2VkdTLTJPUHF5UzE1dnlNTk9CQXlVTmNnWkFvWDlMUdIB6wRBVV95cUxPdFVVUG40M1lMbWJYLVJJczJhSmF4UmdkWXlhdlpOOFYtRXhlZ2pMb1dFWkYtXzBKOUtZNTJ5dlQxSGZqVFBWN196U1lFSW05aVd4QnFsdWFKS3lZeFI4c2RLODA2eXJzZ3JHeVZ5Y1A3SmJ1UjRCQTVMUDlyX1o5c0FjOTk1dFhPM2h4U0lDNGhjdEVjY3ZEbjlXSmxJZlJhckdSRi1keTh2X3BtQW9Nd0NuWjRISFBDOVJoTGZHR3JOdHRDSUxLMjFHSGhjN2t5S3F5dUhhYU8wX2NnaE1CRXNITTVUMmJfamxQNGtYaDFmakJpYlJwWnhmN3VJNmVwZzBIdTZRWFhqemlrRk5tV3lRbmNHZ0Qtc0oxckt4UExZYlJwTU0wdG02c0dXdTJsQTA0Q0d6TkJWVjRYWkZBOFlKLVd0NkVfRHluOC1SdG9sNFdfSXc5b3lYajVTQUtJX2hMMzE3OG91M281QjN3UGtYMTl4bVRBaUotTGk1MjQwZExfLUw5WmdvTk9JblljeHotU085b2ZQM1FzMnpXQ0tyWkkxUGlXTDBSRTdWSjJpMEYxX09KTDB1VnlrZ1VoY2xqcGlXVGp0aUJUelJDUzZtbEpMT3B6dTBGM2hhMl90LW9INUNhOWNmTUZQbjYzQWpWdjh3Sklfb2RTQWswU0EzcHJ0UU5aVUE3aG43TnF5ZTltZG9vUlB1dG1FNlpUQVhLZ3VzZlMyZlFMdHhOXzJGdTFPYmhIMlVSM0hjckprbzZnZ0tQVkZyT2pDR3JuYnJBem5SbUhWVDN6bE9HbFB3SjRpTE9hZVR3?oc=5",
-          "published": "2026-12-19T13:33:33+00:00"
-        },
         {
           "title": "৫ ইস্যুতে বিরোধ, তবু সরকারের পাশে বিরোধী দল - Bangla Tribune",
           "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPV1pzc0lyTFo5MHliR2hIVWN4aUk5TXJCZ3dCN19EQ3U5QzFkVDItY1NXZ2FYRUpYQjIzZFlOQlNzeWxUdnhxUS1qbkFzdC1qb0dDODNYYm1VZEYtOUtfcjVlZXYtM1RMcThFblo4UXFFbXhYdUxjUHNoUzRIblQ4QkhETkVvU3FjSDNCbFF2RnpLZWVzTkY0RWVWQXpLZzFOZEZ4d2t6ajFwN1lKQmloa0EtMENQRnZqV1M4cVIwUU8xTGt5VEF3WktRQ0VheUxGMEE1VGltMnRRbXdLMmF3N2JodWpJYjRHZEFXRXl5VktGWTdOU0hSMnk3VGxIUE1iWmM2LTVPejJFOWFJUjBINW8wX3dJUEpqbU9jZnhPWWxma2J1SElMdnRBUFRiNVd2dC1uYnhMaW9YbG4tN2NvNWtRd3IwRElVVE9QSTUtXzF4bllqS0RSb0E1STZTOFQtcFdyTWNqOUM3TjRIWVRDaWFUeGVwV0NNV0FNWUxlQ0o2YjFhbW5aWGIySWxUeWJkWnBSN2Fnb0dKaUE2dTRIUUFVbjZGM0FEMkN5bmxmaVFKZWxTaExPNkFLcFUwbFlyZUJYTTVpMGpqdi14d2FadlFFU2tHU3BRc2ZSdjFMVWNnb21vRVBONl81cFVLTVdaaUVSbGNwY2pYTEo2OWZVa0s2UEFKbDh3REg4eDR0X3l4VUZydURGdGpEV1liVDBydDJ3UjBzdUlMWVdkZ2xWNkFvdV9NOEctTHZMWmtLMGZxb2w0eVozTm5uNVpTTGPSAdQEQVVfeXFMUGktQzgtMkhPMHlKVjdzVXFYcEtoU3FZTDdFbkJqRTNPZFZxOWNXdVdNUVk4X0ZDUHdXc2hYZU05VEMyWGNHU0RrX19yMmR2NnZFSW1QdXp6YU5HdzFlRUxBbnk3YXFreVh2UFdfMjJia2x5QjVXV0JfcDBJRW5UMnRiQnNCcG1ELVFGeFBwRE51MXMtRmhLSmdCMUVXb3ZNT0ZuT205M1prWGJTaWZIVnJ0SmFzT09ieVhDUDdHdFBBX3pMWEdTVjF0M01aQ1RZckpHNVpESWc5RWkzNzlqV3o2Uno3bVhadmFIVEQ2c0VxR19wN1NPTnNCOXJtN3ZnWF96V08zOTJDRFBlemgzWjhiUk8ySnAzY1BSRGI4UnB6R2F6cjFhR0Eyc04xWnUtbmJreW5OMHZXTWVaSHdZSURnRzdtRGJGVkZ1SGFsaDNVTnYyWF8xSVFIYmhxMVFIYnptejh0TGd0bFNIMnhhTEpiZ2p3MkVJa2E3SHZzOFcxZ3lrMWRzR2p2bjlhVWxDbV8yWXhqaUdtRm43dDRvZnlmazRyZGZlenp4UlVyVXBGc25SbXpTQ3Y0YlNDMVdOMVVEcDkxRHVQQlF5clg0ZGl5cThfRnpXXzlyeWJQVTRKWkJpd3lNcUdxb0JVZ1FWQUlZbzNXa2s4b3ZDejRHcWxSQ3dCc1F0OVVFQ2VBMWpOUmYxRXdBeTBGZmlpWlNPSTJnVEFmNTA4Z1ZSeGlkUGhzVHI5NXAwdFlTb1IxOTBzT3l1LVBpSW9YaHljNzJfVG9xMUg?oc=5",
@@ -456,17 +451,22 @@
           "title": "তামিলনাড়ুর ১২৩ বিধায়ককে গাড়ি উপহার বিজয়ের, নিলো না বিরোধীরা - Bangla Tribune",
           "link": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxQQm5mcGI2Rk5VUTZJRTNZVHVkYkFCUkR0QXpvdWV4WDhyRGNWejk4M1dFQWVhUi1iSHF0SlV4ODV0ZHRlNUFnSmd2QzM2b1pTYWpRN3MzLWlxTlRzNV82dC1ZalhrNXFVQWVCWHpXZUtuMWU2MHVsSmVzN2F6WkUxdGJRbFF0NVliSFIyc1k1WXlyQWJ0VmJTVTZGYU96MWp6ZlVvSGdGTVF6S2YtRUZ2Q2U0Zm9zamU3ZnFJczZ6MVR4RGpZaEJrS3hLTXE3OV9RWEhtM29DWkl2d2otYlN5R1lVYkZqcEkyQVBFeFBzRFd2MVpvR3E5X1owbkJfUFBwVFh4bFNUZjR0dUxCbzFNc1F5R0U0T0lHblU4d0xSXzIxVE1KQUdOTFA0ZzdVQ3NobzdWTlJJUVhwY0lscHhvWE9hUUUyTG9JSlRnZ0V5TnllTHYyb2hZN3ZKMXJNV05vcVV1ZmpNYkRyaHl4UzFBV0hCVkEzNk54dHpjRzNReE1HOENYSmJCTmNHNWNzVlFJa1lKcUJrcFdYc0tSR0pNMks1M29kWUlnRFBOLU50eWp1cHd1SGJ2RGhSWVpQSVRGOE9JR3FHaFVQaVl6WEVoOVVnTlI5cFozTmxickdMQ2F3bkRTZnVXaGQ5bll6d20zNW5yb3NYa1Rwc1kzcmtlT1RzbWc5WGtGMWU1aTFGTXpHcDlvWEF5ZEFjYk9hWW9lci0taEJPNlJhNkFSa3hHTkJIbXpPRlJaOTNjMmU2WVlvM0xwcThlWl91Q1o2ZDNTQnEza0FnQ2VfMVBQcUhzcNIB5gRBVV95cUxQRFZNcnhrbC1Rd2xtdDRIbExJVnBPVnp5eVdxdDZ3MWU3REhwdEpjNXlKWXNuYnRld2RRSDE5VGstQUFmTTJ5aVIyaU4yS0JUcEQyQ3NxUFlEb2F3R0tEa3AwaWJodWxjZ3JNX1hOMkhqTFVRUThUTGprblAwZjlFakp2V0t1YVRSNEV6ZDVsQktWQ09KRHJVSEFQTG1wdHlWY2pvTGxQbm5LOExMRTNCT2hjZUdISDNPZkxxcEl1Mmx6Q3Y0ajFJb2YwVWJoVEl5QWVyOXZ1RERLX0N2NlFpbGQwM3kzUzVSdnlMRU9GTk1va1JoRkVrcGlCUEJNMl9helJNejhXemJhSHlOVmdfckJDZlRZUTNFa2dvYmc2dWlVVWxyakNxVUZxTmpVaE8wOGZPaWtwZDFJQ3YwSXNNd0Z3UC1YTGRuN20taFVRcTRBVkYzYTF2azZybENFUWw4dVBXRTNka2MzbWFYRlBNNXNSV1pyY1FoMng3aXdIME1FUy1mNVpyR0gzYmMzUm1CMG5sdjJmcU1WcWRlSmI2VjNQZDFtUjZNMUVyVXZNeFVDZi1JRUVsRjFwWk5UUTI4eXlCX2xrNFA4OUFjc1VBaWhKSTNiX01CN3NoWGNDcXg4ejdnUG1uSHFoMUF3T0xTbE5GT1NTdlBkMUtRZW9xcXRyY3cxYS1hczBFRzNtVzRWSmxhY0NjVHlZU0pOOElqb0pJdGdhS0dSSmpUVFdSUllLMml6VWEtcnpadnpVblY1aXJ1NVFZUmdXREs0c1RGck9VMldKbW1iVEdNUUpjWGVmVVh1UQ?oc=5",
           "published": "2026-12-17T08:31:04+00:00"
+        },
+        {
+          "title": "বিরোধী দলের শর্তে আটকে গেলো সরকারের ঐক্যের উদ্যোগ? - Bangla Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxObVN6TGdRLUNVVFo5ZnZib01BSkJYdWdHaXpSWXJ4YU1KcFJ0SzFEMmFYSi1BbEZMc0lCTi16a2hnRG85ZnRNcGZBYkVJRFFtbDExdEFFY3NnU2l5eEhDMUVRNFNTSnpnU2ZXeGpnbjJIMWptcGw5amJRdVo2VTg4ekxHM05yMmh2VkZYNDc5c3hhcHFHODFtU0ZYcHNmZnNYbXVTLXNIZW1meGJheDFOdzJPZkcxUTJtQXhsSVRaSE9DcnBJQ3ZrX0R4Q3AyRHUxYTJRbUxLSHFrT0FEOWVGNkliLUx5TXFHbldkN1Nsamd3OEVLV2ZQTGNWVjBCdlhnRFNIdVRxNkNudkt3UXBLZDNMODhJemo5MzZ6LXVOeHNqZmk1N0VjNkFraVNmRGRKRDd4Y0k4Ykl2VGxlYnhSRTY3aFA1alFQbmthTzFLVU9IWERuYVhOcmJjNWUwU3dmOXRrNXdnVXpwOFBmNG8zUWM3S3M0aWJaTDRSc196MU5ULTJTaFlsMlpRY2ljQW8yWjQ5VnlfbTIwcExSUjFIalg3RVJvV05pUnZqd3lwTVJXQzV4Z295QkY5WkFVQmk0ckU0bEZ2UmlZZmZubUlmdnI1Mzc0VGx6OE5ha0xpNUhabDh3aXVqb0JVLXYydEk1Q0kzT0ZpcmJCNTJKTlhvdmdNajFOWDNqNDFyQWQ5Y0Z3Q1FVZ08tN2p5SWp6M1dNLUZxeFlPVmowa25fUk5sOG5zU3JSRTduTHlfSVhTSERiY3daTmFuT1I0d0ZTbk9nZ3FWT2c3ZEQ1WVXSAeAEQVVfeXFMTlJ6TGNFMjVXTEo1SzlBMnZVd1h3TE4wZmhVbE5GTHJDaFE5Sy04dXJCdi1UaU1IdWhxRU1tM09lemh2Z3c0TTV2T19TNVVVVkEyOFdyYWxucjVlSjBjLWZ0c2V1RlBGQ043MlVxbmRYcWFvbkdfVXBYc2ZHR0hJZnNOaEhTMlNlaXdvNkl1ZmhSWi16RHUtZFpnTzNSdmR4NTdrMnFXVkk5NDIzTEhHbkNvc0ZlTUVQcEpMMTlkd2QzMmthM0wtSzNHTlFEandvazlRc3dTckpUckdwazJVcmVsdVhId2sxWFk1clU1RXZDZlM3NUlwODRUcElhYkdmX18ydGptV0dsYm9Kako1aGU1MWFuMVg0SHRhOE1jZkFlZkszTkhxZnFIMzh0RjdjY253dzdPSzJoanVoS3BlV2Y1QURybU9HemQ5aXJpOUNYbWIwdnRzRnBuSDNSM1JuQVBveXRtQzNhbmE3bHR4Rk5BRWlmWU1hajZPWDZmMDE2RDJnOFJfNkh5ZURJcFRNc2hpMHZJNjZuSlBEVldMQ3N3dVpMcC0tYlJiZjVSWkRnOGlsUm1XNDRMQk5RMWI2Rl9pUEktbmJpa1RkbEVST1diUXc1cGVXZjBWT00zbHNRR3VXR1VfeG9jUWhyeVBlU2VHRi0zNHlUM2VkM1NySnVrV0ZSRmlqNy1sQjFpS3MzT3daRlN1RlpYaFN1TnFtV2xkaUxfRjg3SEQtNnRJUzd0OHRiMWg1RnhnTlhxcW9oWTBUZFJ5aHU5bDIzYUN6eHhjWm1BU2ptLW5LZkZIUS0?oc=5",
+          "published": "2026-12-07T08:00:00+00:00"
         }
       ]
     },
     {
       "domain": "risingbd.com",
       "status": "seen_in_rss",
-      "article_count": 110,
+      "article_count": 109,
       "sample_articles": [
         {
           "title": "বদলে যাওয়া সারা বললেন—ব্যক্তিগত জীবন আড়ালেই রাখতে চাই - Risingbd.com",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QazAta3dDSlRyR09Rb1pqaGN1UXNsYjZ6a1hCa05jenprbVNjN3BsM2M0X24za3lnM2hkQXNsM01NcnRGeE5ZbUtQSDdrVlJxOWfSAVJBVV95cUxNUGswLWt3Q0pUckdPUW9aamhjdVFzbGI2emtYQmtOY3p6a21TYzdwbDNjNF9uM2t5ZzNoZEFzbDNNTXJ0RnhOWW1LUEg3a1ZScTln?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JM21nYzJmRDBSbFJyWEJFSzNBeU9ZT0Ria2ktN2VVLWR1UTg5U3cxN19UaWI1N2dZVWVDRGVNNEtkc1hhU1pMSVNwM3RXaWxSTnRlLTNyeTdNNW1pclNn0gFSQVVfeXFMTVBrMC1rd0NKVHJHT1FvWmpoY3VRc2xiNnprWEJrTmN6emttU2M3cGwzYzRfbjNreWczaGRBc2wzTU1ydEZ4TlltS1BIN2tWUnE5Zw?oc=5",
           "published": "2026-12-12T02:30:00+00:00"
         },
         {
@@ -484,7 +484,7 @@
     {
       "domain": "sarabangla.net",
       "status": "seen_in_rss",
-      "article_count": 120,
+      "article_count": 116,
       "sample_articles": [
         {
           "title": "ইউপি নির্বাচন / রাজনৈতিক দলের নাম, ছবি ও স্লোগান ব্যবহারে নিষেধাজ্ঞা - Sarabangla",
@@ -505,30 +505,14 @@
     },
     {
       "domain": "thefinancialexpress.com.bd",
-      "status": "seen_in_rss",
-      "article_count": 190,
-      "sample_articles": [
-        {
-          "title": "Gross forex reserves rise to $34.15 billion - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xYV9vUTdlRmVRZ25zbWswM29KY1NjN25nYWpMSXVidmN6RTY3OG41N1RmZTRFWGx1UU9ZVjlMNUtrcnlfc20xMnh2aFdDZ3R6a196ejRYQkJZT1NWUV9FOUMybWtWbjd6cE13WkpiWXk5RThHNTBhc3RTa21mS0E?oc=5",
-          "published": "2026-12-14T16:35:05+00:00"
-        },
-        {
-          "title": "Gross forex reserves rise to $34.15 billion - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xYV9vUTdlRmVRZ25zbWswM29KY1NjN25nYWpMSXVidmN6RTY3OG41N1RmZTRFWGx1UU9ZVjlMNUtrcnlfc20xMnh2aFdDZ3R6a196ejRYQkJZT1NWUV9FOUMybWtWbjd6cE13WkpiWXk5RThHNTBhc3RTa21mS0E?oc=5",
-          "published": "2026-12-14T16:35:05+00:00"
-        },
-        {
-          "title": "Gross forex reserves rise to $34.15 billion - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xYV9vUTdlRmVRZ25zbWswM29KY1NjN25nYWpMSXVidmN6RTY3OG41N1RmZTRFWGx1UU9ZVjlMNUtrcnlfc20xMnh2aFdDZ3R6a196ejRYQkJZT1NWUV9FOUMybWtWbjd6cE13WkpiWXk5RThHNTBhc3RTa21mS0E?oc=5",
-          "published": "2026-12-14T16:35:05+00:00"
-        }
-      ]
+      "status": "not_seen_in_latest_fetch",
+      "article_count": 0,
+      "sample_articles": []
     },
     {
       "domain": "dhakatimes24.com",
       "status": "seen_in_rss",
-      "article_count": 116,
+      "article_count": 115,
       "sample_articles": [
         {
           "title": "বেটিং, ক্রিপ্টোকারেন্সি ও ফরেক্স ট্রেডিং নিয়ে বাংলাদেশ ব্যাংকের সতর্কবার্তা - Dhakatimes24",
@@ -541,16 +525,16 @@
           "published": "2026-12-19T11:42:00+00:00"
         },
         {
-          "title": "ডিবি রমনা বিভাগের এডিসি (অ্যাডমিন) হলেন সালেহ্ মুহম্মদ জাকারিয়া - Dhakatimes24",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TXzB1bFhwQUdVSk1WR3V1M2g5bnF2TENIY01fUUtQeG5vNWtuSHlQSzZsR1ItMGJaWGstZkdHM0tneWt6NDVGR3gwN1BfZmtVZEl2WFBqdVFOQQ?oc=5",
-          "published": "2026-12-19T16:00:57+00:00"
+          "title": "চট্টগ্রামের শীর্ষ সন্ত্রাসী রায়হান আলম অস্ত্রসহ গ্রেপ্তার - Dhakatimes24",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6bl8tSGdmaGprZlhvbWhjOFh1di03VEpxSzdpU3F1dll5ZXFKSDF1UVNMck5oYTF2aTVZYV80T3V0UW9HNkJQQS15dTdOZm9PQlpiQXdndUczdw?oc=5",
+          "published": "2026-12-20T04:18:00+00:00"
         }
       ]
     },
     {
       "domain": "protidinersangbad.com",
       "status": "seen_in_rss",
-      "article_count": 107,
+      "article_count": 104,
       "sample_articles": [
         {
           "title": "টেকসই অর্থনীতির জন্য ভারী শিল্পের বিকাশ অপরিহার্য: স্পিকার - Protidiner Sangbad",
@@ -558,14 +542,14 @@
           "published": "2026-12-18T17:21:37+00:00"
         },
         {
-          "title": "ফুডপ্যান্ডার রাইডার ক্রিকেট টুর্নামেন্টে চ্যাম্পিয়ন বেইলি রোড নাইট রাইডার্স - Protidiner Sangbad",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFRW1YRm9QUHpTUlpNYlZtMFZGeUktWHpuQUJGa0xGMV9lNXl5Z3BKWlo3V183ZHp6YzdJeENYZXc3RlViV3cyV2JFRTN3R1lwVC1XaXpxYzdXTnU4UXQ4dEF0ZURaUFg0b1RZM25GUEVuS1J2ZFdF?oc=5",
-          "published": "2026-12-19T19:11:48+00:00"
-        },
-        {
           "title": "যে পথ পাব, সে পথেই দেশে ফিরব, দ্য ওয়ালকে শেখ হাসিনা - Protidiner Sangbad",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT0tiN0lET1NaTl81ZDFGNzBkQ2d2dGNkY0pZME9OSVBkOC1zVDJDam42UEpnU0hXZFZkak9JLV9WYVg1NlN2YlJlWDIxWUpLZTQ3LXJNT3p1Rl95N3c?oc=5",
           "published": "2026-12-18T09:36:40+00:00"
+        },
+        {
+          "title": "নতুন দায়িত্বে স্বরাষ্ট্রমন্ত্রীসহ ১২ মন্ত্রী-প্রতিমন্ত্রী - Protidiner Sangbad",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvcV9KcFFFMlRfSnUzT3pQNVBkdFRIX2lxNHZ3ZnpyeThRRE1Rc3ZBNS1xbnljSjE1YXdYUU5fNDlNYXdrcGh5ckFqSllYb0J0LTZRVnY3UVVidUVHbXc?oc=5",
+          "published": "2026-12-15T14:15:07+00:00"
         }
       ]
     },
@@ -575,11 +559,6 @@
       "article_count": 106,
       "sample_articles": [
         {
-          "title": "টাওয়ার নির্মাণে অনিয়ম ও প্রতারণার অভিযোগ সামিটের বিরুদ্ধে - VOD Bangla",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfcm96RmFfWFN6WTBFdkR1MUtfNGVwN1d0aDNDd3dMTERNUlE4TWgyc0tDcjBiU1lOMmV5TFJkMHBKdW83TTZXVExTZ0NJbkNfbExkQTRUUkV4UnZS?oc=5",
-          "published": "2026-12-09T14:52:10+00:00"
-        },
-        {
           "title": "সার্ভেয়ার পদে ৩০২ জন নিয়োগ দেবে ভূমি মন্ত্রণালয় - VOD Bangla",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ySnBCbGItaUJFU0haRi04UkNnM1F1UWhCTWtXWVhkNGZYNU9KOVliNDRvay0tdnVkdHpIeHFCT0ppckNIMjhuSW5id1NlU2FJek9hem1JYk5Bb19p?oc=5",
           "published": "2026-12-10T08:00:00+00:00"
@@ -588,6 +567,11 @@
           "title": "সাবেক সচিব আসাফ্উদ্দৌলাহ মারা গেছেন - VOD Bangla",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tSVlleVhnU2sweUx5dDRCbnNibVFkdFlrOF84MV8wdGFWeVI5aUNJclFhY1kxdlUzazhFMGFZeEZCLUE2NkR4cmNkdGJJaF9MMGYzUVBFNnpnS0ta?oc=5",
           "published": "2026-12-18T15:08:43+00:00"
+        },
+        {
+          "title": "হেফাজতের আমিরকে দেখতে হাসপাতালে ধর্ম প্রতিমন্ত্রী - VOD Bangla",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90MFJlb1ZFQWlwUkpUdTlZSXBuT3FBOThrZk9NSC1FZzNRcXpMcFluT0EzQUl3X29qcmhJSEJxR3RxV2c2WWN6Slk0SjRSbjJzcDQ2dF95aFpSel9o?oc=5",
+          "published": "2026-12-18T10:29:56+00:00"
         }
       ]
     },
@@ -606,21 +590,21 @@
     {
       "domain": "daily-sun.com",
       "status": "seen_in_rss",
-      "article_count": 216,
+      "article_count": 198,
       "sample_articles": [
         {
-          "title": "Forex reserves recover on strong remittance inflows - www.daily-sun.com",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZZGREN3pKcXdzNm1QLWJFbElpOFVha3ltbkZORWhiZGtpRTV5SU1yczVRcmJhb0dwVVhJc0g2M1p1WEFud1BYU0tMSlBOU04zanZzWWJiOUNNTE0?oc=5",
+          "title": "Forex reserves recover on strong remittance inflows - Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50WjRZbzMyYnRDR3ZaOHRuQXNfZkxtRTNIVzI1ZkJmVE9Sd19BRlBkTjl1LVBQVUhRSjhJWnZKc2stN0VIdWxjRDZIQ2ViT0stVm5Z?oc=5",
           "published": "2026-12-19T18:00:00+00:00"
         },
         {
-          "title": "Forex reserves recover on strong remittance inflows - www.daily-sun.com",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZZGREN3pKcXdzNm1QLWJFbElpOFVha3ltbkZORWhiZGtpRTV5SU1yczVRcmJhb0dwVVhJc0g2M1p1WEFud1BYU0tMSlBOU04zanZzWWJiOUNNTE0?oc=5",
+          "title": "Forex reserves recover on strong remittance inflows - Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50WjRZbzMyYnRDR3ZaOHRuQXNfZkxtRTNIVzI1ZkJmVE9Sd19BRlBkTjl1LVBQVUhRSjhJWnZKc2stN0VIdWxjRDZIQ2ViT0stVm5Z?oc=5",
           "published": "2026-12-19T18:00:00+00:00"
         },
         {
-          "title": "Forex reserves recover on strong remittance inflows - www.daily-sun.com",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZZGREN3pKcXdzNm1QLWJFbElpOFVha3ltbkZORWhiZGtpRTV5SU1yczVRcmJhb0dwVVhJc0g2M1p1WEFud1BYU0tMSlBOU04zanZzWWJiOUNNTE0?oc=5",
+          "title": "Forex reserves recover on strong remittance inflows - Daily Sun",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50WjRZbzMyYnRDR3ZaOHRuQXNfZkxtRTNIVzI1ZkJmVE9Sd19BRlBkTjl1LVBQVUhRSjhJWnZKc2stN0VIdWxjRDZIQ2ViT0stVm5Z?oc=5",
           "published": "2026-12-19T18:00:00+00:00"
         }
       ]
@@ -670,8 +654,13 @@
     {
       "domain": "ajkerpatrika.com",
       "status": "seen_in_rss",
-      "article_count": 137,
+      "article_count": 142,
       "sample_articles": [
+        {
+          "title": "শিক্ষার্থীদের ব্যাংক হিসাব: মূল্যস্ফীতির প্রভাব খুদে শিক্ষার্থীদের সঞ্চয়ে - Ajker Patrika",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tOWI1Ujh1QnhpbERDNFV6WjN2X2xxNFA4ajNXaXlmdGxVeDZGS29Ebmd6MmJVTmhwYTBzZjVGeXFCdGpldjdjYm5GQWJrbHUxVFNudXQxSEdEbV9nOWF5ONIBZkFVX3lxTE14cWhwUVYtMDV2R2huYnRvc05RcVk2THVXWVZFeVcyZHZKZTFpTUxSdnYtaUNuMV9ZTEdYOEFDVnNmV2U4cEs3bzFVYU5DSENVeFlMRU56VHdkdGgtb1hPZTNMa1d0UQ?oc=5",
+          "published": "2026-12-19T21:30:00+00:00"
+        },
         {
           "title": "সুদহার বাড়াল জাপানের কেন্দ্রীয় ব্যাংক, ৩১ বছরের মধ্যে সর্বোচ্চ - Ajker Patrika",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RME5BbkRhMHVlZG5IdGY2cnBtQUlXOWZnQTI3OFQ5M3IyRVVLRnJQTG9xWW5wX0dFVWVmVW94LWJyMUlHUTNOLU5oSE9wVnRXZlI0VTlDOXktUFJUbXNkLWNsSlp3UU5xSjNuSzFWYkjSAXZBVV95cUxPVFZKRmtkWVRMTTNkNHBxeXZaeEs0bmhkd08xek1aRldMUlZDRjkxUmpZcDZMMVJuTklyUV9WT0ZsTW1uWHdPYVZaUndOVEhvTHpkcVJBRWNPZ1FHdlJkOTFCbVBmazMxY2c0VERjUTZOX29HYkZn?oc=5",
@@ -681,18 +670,13 @@
           "title": "পণ্য আমদানির সঙ্গে সেবা খরচ যোগ করা যাবে না: বাংলাদেশ ব্যাংক - Ajker Patrika",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRFljeUZraDNDRGxCX0NqanFpUXptdENsd3BVSm1Pa245aTJFTmMwQm52Y2xkb3BYVVEwZzBRNENSQ1A0N2w2NGp3Ul9RMDF0d29wcUFWY05LQVRGZXV1aNIBZkFVX3lxTE5QVDQwdzRXOUVvblhZZ0d5QVBsbVZMendNZU9paDBhc256Ylo1YVc1TFV3bzF5aW02dlVkNjExZFp0Rm96R1I0ZEpobEFldEZ1YTZmRWo1Zi1VRERvUm56YW1mTTNFZw?oc=5",
           "published": "2026-12-15T13:46:08+00:00"
-        },
-        {
-          "title": "চাঁদেও খনিজ ব্যবসা করবে যুক্তরাষ্ট্র, ৩০০ বিলিয়ন ডলার অর্থনীতির লক্ষ্য - Ajker Patrika",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uT2NZOW9MTUhRRFk1MnlIS3lJOUVOMzJ6TS1DQjVwSHdibFZGcEVhMkM5U1hJVTdZaDlQbDhkRWF1OFlRcVZmQ2E2cWZOYW9lU0pJZkdHTy1YeXFXandkRDcwbFFHQ19LX1dtRllweTdPakdvU2fSAXtBVV95cUxNc2trejAzLVE3X1dkcG5QQ1hRd2R2bjhjM0JZandHMV91YlI4QjZFeW52ZzI3MENtOC1KM29obUVFbWdkeG5NSWtJQ3FHa1ZnSndKOHdhN0R2TE9VQjc5VTNCSnF2SVZZbnEzSTlDOUVqbzJsaklHdWQ0NlU?oc=5",
-          "published": "2026-12-18T10:04:39+00:00"
         }
       ]
     },
     {
       "domain": "deshrupantor.com",
       "status": "seen_in_rss",
-      "article_count": 82,
+      "article_count": 83,
       "sample_articles": [
         {
           "title": "বরিশাল হচ্ছে না ডি-থ্রি টুর্নামেন্ট, সব ম্যাচ হবে যেখানে - দেশ রূপান্তর",
@@ -714,8 +698,13 @@
     {
       "domain": "channelionline.com",
       "status": "seen_in_rss",
-      "article_count": 129,
+      "article_count": 127,
       "sample_articles": [
+        {
+          "title": "মূল্যস্ফীতি সামলাতে ইউরোপীয় কেন্দ্রীয় ব্যাংকের নতুন সুদের হার | চ্যানেল আই অনলাইন - Channel i Online",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalp6SlpfRUhUYkFYR2FHd0NZdjRjb3RRZmVHbGUxdzhlanl6dGdjb0FwckR3eUlQd3lJQ2pveHdyRWhWU0NjNEhxZjBPemNYbzFSX2xORnl0TXhMdGZnSzAtSV9OX3FKWGJXRlBZUERQcndMXzd1Z1VyQ0VLR2k5UQ?oc=5",
+          "published": "2026-12-17T16:10:18+00:00"
+        },
         {
           "title": "অর্থনীতির ৫৫ বছর: অর্জনের ভিত্তি ও জরুরি সংস্কারের রূপরেখা - Channel i Online",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10OGlqeW9KOGtnZ056NzVzNXZKUHdPYmhLTzk1Q2hzT0F1ZmxnWExrX0hlNFIwcUp1S2c3blNqWHFKcmFsZUJ1akNuWXdaZ3BsUElGdVJtZFZSb0hQNHlRTXRsTEhSOF9UV256TzZJbUlVeUpfSGpFUw?oc=5",
@@ -725,18 +714,13 @@
           "title": "জাপানে ৩১ বছরের সর্বোচ্চ নীতিসুদ, নতুন হার ১.৫ শতাংশ - Channel i Online",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PcVBXVmh2S255QldJc2h0N3RSQnJoN2V6UkVFRzZpY2I1QS1vLVpSaU56d21vc1RVT19TSFQ3VGpaTW44TXhaZXFKSmNVM0x3VFBFazVKZ0FiUGhtck9Ycm1Wd1hNZE5MVmRlUGI2VmVUUWVUU1dHSQ?oc=5",
           "published": "2026-12-18T12:05:40+00:00"
-        },
-        {
-          "title": "সাউথ আফ্রিকার দরকার আরও ৩৯১, হাতে ৮ উইকেট ও ২ দিন - Channel i Online",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53V1JGdGhoQXdpNjg0c3hjckl1V3FZNFB1S1pYbmFpdWxHUURySEhrUTQ1YU04MnRwN2RKOWF1QVdCejQ5Y1lEcHVhYmhFVTdvYXV2Wk1FZm5Yc0o5QWM1djJPNFJZX3k2MjBWVFA5WTZHeERxOVdGUA?oc=5",
-          "published": "2026-12-19T16:25:30+00:00"
         }
       ]
     },
     {
       "domain": "newsbangla24.com",
       "status": "seen_in_rss",
-      "article_count": 461,
+      "article_count": 455,
       "sample_articles": [
         {
           "title": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধি দলের সাক্ষাৎ - News Bangla 24",
@@ -758,7 +742,7 @@
     {
       "domain": "dainikamadershomoy.com",
       "status": "seen_in_rss",
-      "article_count": 402,
+      "article_count": 403,
       "sample_articles": [
         {
           "title": "জাপানের রেকর্ড ভাঙল চীন - Amader Shomoy",
@@ -780,8 +764,13 @@
     {
       "domain": "dainikazadi.net",
       "status": "seen_in_rss",
-      "article_count": 83,
+      "article_count": 84,
       "sample_articles": [
+        {
+          "title": "চাঁদাবাজির মামলায় দুই বিএনপি নেতা গ্রেপ্তার, প্রতিবাদে সড়ক অবরোধ - দৈনিক আজাদী",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMExSTTJxY0lrY0FyQklJTS03RThIa2tYaHRlajFyVm9rdVpyZmpQQmxBeUNFSjdSbEUxVjVuT2VHUGVQOTUycWpTWDZKdnhYNExOWjhEcnlObjFybnQxSDZTbW0yN3Y2Rm5JZC1QTm9DaGdXRUZHcmw2UDh5SjBORnhZWQ?oc=5",
+          "published": "2026-12-19T03:10:00+00:00"
+        },
         {
           "title": "মৃত্যুদণ্ড এড়াতে জাতিসংঘের হস্তক্ষেপ চান শেখ হাসিনা - দৈনিক আজাদী",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObTlDcDluVFlDc3BnN2NUblJob0xWTDN0T3BuODh0TGpvaWRDV29zNGZycXhmaEctdURPajNWc0diVVlodkVWakIycVVIbzdUUFRCTGQ3QUZJdllGN1BmZDZOVHVGM3RMX3dRMEs4RVNEYml4OF9nQUVtU0Y2NkNjMWh1VExtT00?oc=5",
@@ -791,24 +780,14 @@
           "title": "জিম্মি বিজিবি সদস্যকে নিয়ে নতুন ভিডিও, কেএনএফের পাঠানো বলে দাবি - দৈনিক আজাদী",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yWElUejB1cFRsVW5UZ09EeGNYWW1ib1U2d3ktRTFDZUVQVDJmZ09oWEVPOGJoRXBHdkFRd1VWMkpNdFhPeDE0ZXF3b0hIQWxHVGVRTjZHQV9waVJrc1MtZ0Jn?oc=5",
           "published": "2026-12-16T18:17:05+00:00"
-        },
-        {
-          "title": "ফটিকছড়িমুখে বিশাল গাঁজার বাগান ধ্বংস করল সেনাবাহিনী - দৈনিক আজাদী",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlAtZkZ3bW1WcWJfMkQyd01xNlk5bVMtOThmcFZNSEJDTHY0bVJ0Sk9SYU0tNGgzZXRKa2JqYzI4SkdjblNzLXFOLW02VElLb21udzRDWXpsMzE3cTBUR2VmZXNtUWhpX0pBd21XZTZzU1ZfekRCQVVlNV9SOW1aMDdheXJ6aUZEYmM1dG9OOFQ5RWw2UkFFTA?oc=5",
-          "published": "2026-12-18T02:37:00+00:00"
         }
       ]
     },
     {
       "domain": "dainikpurbokone.net",
       "status": "seen_in_rss",
-      "article_count": 105,
+      "article_count": 104,
       "sample_articles": [
-        {
-          "title": "তামিমের ‘প্রিয় বোলার’ এখন অটোরিকশাচালক - দৈনিক পূর্বকোণ",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQ2tya2VVYWh6ZUc4cFdDRTlWYnJsNm4yZkcxbThaZ3g5ekk2UTVweVBfVWlXamtoVnQ5czZ6LVNIWFVQSGJfQ1dIRVlGVXh6cUdHaGNSbzBBQQ?oc=5",
-          "published": "2026-12-15T05:37:00+00:00"
-        },
         {
           "title": "ব্রুনাইয়ে দৈনিক ৩৬০০ টাকা বেতনে কর্মী পাঠাবে সরকার, আবেদন যেভাবে - দৈনিক পূর্বকোণ",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaa1ZIcVlMZWNUMGFKWHN4VDl3WHlvaTNPc2FNM3VGRHpfMzVaX3BDTm55WG9ZLVBkcEpuaWIwVXBZUFNjd3I0QVdXQjY1blVj?oc=5",
@@ -818,13 +797,18 @@
           "title": "রাঙামাটিতে কেএনএফের হামলা: হেলিকপ্টারে হাসপাতালে নেওয়া হলো গুলিবিদ্ধ বিজিবি সদস্যকে - দৈনিক পূর্বকোণ",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOVdrUTZPYVl0eWdoWGZqeDJzNTZpUVRXTkNybnMyUnIzcmRzWldqejR2VlI4V2gyYldtdTFkaTVwWkNTOTh3RUxDYS1ZZEZfNTYwMnhOV3lZcklGbFAyZkZBcw?oc=5",
           "published": "2026-12-14T20:47:00+00:00"
+        },
+        {
+          "title": "মিরপুরে যাত্রীবেশে চলন্ত বাসে আগুন - দৈনিক পূর্বকোণ",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oR0FPZHozNmtCOVl5Rk9RWUhTTTh2VF9QWk1KSFJQa2pHZnJWNlQ1QThQZ3g4aTRjNlNJZjQ3Y2h4SXVTNFdlREVidkJqcC1FZXFEeEd5aw?oc=5",
+          "published": "2026-11-28T04:44:00+00:00"
         }
       ]
     },
     {
       "domain": "purbanchal.com",
       "status": "seen_in_rss",
-      "article_count": 34,
+      "article_count": 35,
       "sample_articles": [
         {
           "title": "2026-11-25 - দৈনিক পূর্বাঞ্চল",
@@ -846,7 +830,7 @@
     {
       "domain": "ctgpratidin.com",
       "status": "seen_in_rss",
-      "article_count": 85,
+      "article_count": 89,
       "sample_articles": [
         {
           "title": "সেন্টমার্টিনে আটকে পড়া ৩০০ পর্যটক ফিরলেন টেকনাফে - Chattogram Pratidin",
@@ -871,9 +855,9 @@
       "article_count": 145,
       "sample_articles": [
         {
-          "title": "বিশ্ববাজারে কমল স্বর্ণের দাম - Gramer Kagoj News",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZ0ZkTXlGRGRIdllNMjVIVnpRdkk5ZTBuSWd4X28tVm11X0o2Q09QWWk0LTd4Wmx1bHdTcE5TcC1yTHVtNW5QM2N4TVhFU0ZTV2VDVw?oc=5",
-          "published": "2026-12-18T07:16:00+00:00"
+          "title": "প্রিমিয়ার লিগে ম্যানসিটি ও লিভারপুলের জয়, জোড়া গোল হালান্ড-গাকপোর - Gramer Kagoj News",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5Z0plTEFybjlBZVRYY0JfMFpla3I1cnVHWlFOcDdiTVozcjRrem1OSktjdzB6dFJqeEoybzI0MGZwNXNvMXhRM3ZZX0h4X01RWS0w?oc=5",
+          "published": "2026-12-20T04:25:00+00:00"
         },
         {
           "title": "এআইয়ের সহায়তায় বাড়ছে সাইবার হামলা, ২০২৭ সালে আরও বাড়বে ঝুঁকি - Gramer Kagoj News",
@@ -912,29 +896,29 @@
     {
       "domain": "dailynayadiganta.com",
       "status": "seen_in_rss",
-      "article_count": 127,
+      "article_count": 120,
       "sample_articles": [
-        {
-          "title": "টেকসই অর্থনীতির জন্য ভারী শিল্পের বিকাশ অপরিহার্য : স্পিকার - Daily Naya Diganta",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2cGZ0UURUaTd0ekU3MDRpTnVnX25ybXZud2dBUkR5Q05vTF9Wb1NPZkNoZWJlM25GLTZrNVpQQ25BV1JRM3NxYmNEa0hXWmNUdlBUU2VTcjZlNGpWcUpJ?oc=5",
-          "published": "2026-12-18T17:59:00+00:00"
-        },
         {
           "title": "সৃজনশীল অর্থনীতি বিকাশে শিল্পীদের পাশে শিল্প মন্ত্রণালয় ও বিসিক : শিল্পমন্ত্রী - Daily Naya Diganta",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03UXZnQ09LbFRlcTk4MlFjTnFBMmh2Wjczb0c0UTZfa0VZS3dZTzV5TU1Dc2pKOXVramFocm43c0tOSjZrOVBaUVlkNUw5T1Zwb2hCeGxscm5TQWlEbWpR?oc=5",
           "published": "2026-12-18T17:53:00+00:00"
         },
         {
-          "title": "ডি থ্রি টি-টোয়েন্টির সব ম্যাচ ঢাকায়, পরিবর্তন উদ্বোধনের সূচিতেও - Daily Naya Diganta",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PU2o5M2xOU1RKMkFoalJLbHZ0YmtxVjM2NGVHN0E1d1N2S1FQX0RrTXUxUHdyQTg2NDcwdExLX0ZXazhTUi1vZlFBZFg5WFhMemU1SVQycVNDT2Ew?oc=5",
-          "published": "2026-12-19T18:23:00+00:00"
+          "title": "বিশ্বরেকর্ড গড়তে দক্ষিণ আফ্রিকার দরকার আরো ৩৯১ রান, হাতে ৮ উইকেট - Daily Naya Diganta",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XQkdOcFhsWmU5dnpVSVZwY0dYa1RodFhJeERYdDNtU0ZjWENDUVN1aGFCc3hIMjVzUXR0WXNwQVl3Nng2OE9ISjBnR3ljdXFpSmZRckczd1JjZWlBYlE?oc=5",
+          "published": "2026-12-20T02:52:00+00:00"
+        },
+        {
+          "title": "ডিএসইতে সূচকে পতন, কমেছে শেয়ারবাজারে লেনদেন - Daily Naya Diganta",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zMnV4aTlVYnFXczlwQmNzZVNJVWtyU3ZOdWJXYUtERHF4amhhYVFMSXpCYTFWV3VsU0JNUE40RlZ2cXFzalRFSzE4a25ZMElBMTBWdlJIeU1KNzc0cC1NUzBiTDU?oc=5",
+          "published": "2026-12-17T10:52:00+00:00"
         }
       ]
     },
     {
       "domain": "bd-pratidin.com",
       "status": "seen_in_rss",
-      "article_count": 116,
+      "article_count": 119,
       "sample_articles": [
         {
           "title": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধি দলের সাক্ষাৎ - bd-pratidin.com",
@@ -942,14 +926,14 @@
           "published": "2026-12-17T07:40:54+00:00"
         },
         {
-          "title": "পদ্মা ব্যাংকের পর্ষদ বিলুপ্ত, দায়িত্বে কেন্দ্রীয় ব্যাংকের প্রশাসক - bd-pratidin.com",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UQVIzZ25KTzRjVi1fcWdQdVd5TDgzc1BBNWVBbUxEZlpiZ19qQVYzLUpUNWNLLWhFVkpZeGtNdjVSTlplZUZlRjJiS2pXdXRQSVFydWk5TEhjS2tIUnNHTW1MbzY?oc=5",
-          "published": "2026-12-19T03:27:23+00:00"
+          "title": "২০৩০ বিশ্বকাপে খেলতে ফিফার বিশেষ ছাড় চায় ১২২তম র‍্যাঙ্কিংয়ের সুদান - bd-pratidin.com",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfY2hucGJGSE81amNfOHlZY1dYT0hmdmpjY0t3MVc4bEdWSVFNbDFIRVg1bkFmSXM4UkdrdURNSDJFaDZIdDdxenlyb2lXajhMYl8yXzItU3NRLXBIbl81dGZ3TQ?oc=5",
+          "published": "2026-12-20T03:02:57+00:00"
         },
         {
           "title": "Video Gallery | Bangladesh Pratidin | Highest Circulated Newspaper - bd-pratidin.com",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzUUhPbExxNFJqLTgxdllOZnItWHVGbEEzUWF3ZXhibEp5QUl2QUtmLXIzc0Fab1NXX1FvTlpXMWR4OEtxQ1l4UjV2TVFpM00?oc=5",
-          "published": "2026-12-19T03:02:00+00:00"
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05QXlnSlE3eXRDSmtLbjVuWnQ2amhvRldpZ0UtYmlibHpPdlo4bUJDa0Uwb01oVVQ2S2Z6TVBqcWpKMDQ3VlAxeXNjZ013djA?oc=5",
+          "published": "2026-12-20T03:05:00+00:00"
         }
       ]
     },
@@ -962,22 +946,22 @@
     {
       "domain": "amadershomoy.com",
       "status": "seen_in_rss",
-      "article_count": 102,
+      "article_count": 105,
       "sample_articles": [
         {
-          "title": "অর্থনীতি - AmaderShomoy.com",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11TWpWVElLenlPUW1FcldrOEV5eTBFS2NmUWJ5RFdLNTEzYk1OR2pZWDVvcWNIZkZMLVVQSHk2OFFfSEpKTTlYM3hlQjBtbTNwU3AzWk9fT0xsVk5IVWt3UnIzSkNhS3o5Rnc?oc=5",
-          "published": "2026-12-19T11:05:55+00:00"
+          "title": "বরিশালে হ‌চ্ছে না, একদিন পিছিয়ে ঢাকায় শুরু হবে ডি থ্রি টুর্নামেন্ট - AmaderShomoy.com",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQQWlvaV9fcHZuWV9YT1ZxODZaMW1HeE5tNkxDWXZKaEh4cWJvSC0xem9yeFRzOFRuZk5QR05IdmJZaFJKZjdNbXFCWHhxRjJUVm1NbW5GdTVjRngwbWQ3Y1VwdmJCdDVGLUNBSl9vZ0hPekJWX05kVU9vV0syMGhjRm9BaXZWbmNDSXJhRi1mZ3JENkVBaHk3TTZtLTZjN25mUnFyODlfRXM0aWxvX19LSDdhcGo0Q2NZRDdvLUM3THNCOUJKSEliT1A0NDg2dGhLeEg2OGk3U2Q0eC0yWDRGeXdfbGhqTGhWbVZfOF9sZGhJMkVYUXBuUHpWQ0l3Q3ZldUFaaHlTYzd2NmVxeTZvOUYybXlWc3ZYakJ5eG5kS2Fzd0p4aWxZTS12TUxTZnFWTWVBUFB5M2lqQVEzcWZZWU85aVhEbGRlYmNUaHg3Q0FJRU1uZzlCVUpoN2F5STl1N1E?oc=5",
+          "published": "2026-12-20T02:34:13+00:00"
+        },
+        {
+          "title": "‌বিরাট কোহলিকে ৬০০ কোটি টাকার প্রস্তাব পা‌কিস্তান সুপার লিগের দ‌ল হায়দ্রাবাদ কিংসমেনের - AmaderShomoy.com",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcGUydTJnYTlvSGgzNzRwdXctU3JMZXhKRzVLeUFQQ1VXc1dqSHhzODgybUhlZmJRUEhRTTZFYmVlR1NWNDBpTGV0d2tUNjF6S2RXbDF1NEN6cHB3SkRjU1plOUJtbWVRTUpGZVktMXdOQ1RmMnlVWGVXMnVnQWl3TkNJTlQ3M2EzOFZEbTRTQUpDZGF2Q21uUFVVS3l1MDRHWEJFSEU5blRoNDBvYjdvWlM0UjRNbEw2N1p6MWpsOUQtWXhJR29xQWRxa1JhWnlvWGJJc21EVlBOcEc5TFNnWjZYQ05Kc3JVTTE0M0JZcmFhWkloTU51MkRtbkwzNWxQMnlTR2toZ0RMWm1LbHlla0xPVWV2NzQ1SVgyb0hhWGItcUlSUm9uX3dEaElvMmM3Q2NPYUxHZ0kyQWdnMlIyZnk5b25YLWprcV9OM2tNVFhwMmlCWUpLTGpmNk5tYUdmOGc?oc=5",
+          "published": "2026-12-20T02:29:00+00:00"
         },
         {
           "title": "শিক্ষা - AmaderShomoy.com",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90OVFwNER2SF9DQTBIcUQ2NWF0bWluZlJnUlIxZnpZSzZ2X3RPYU1xSlo1TlhjVGI5cE5KdG9GTWNRNk1RNlpXeWhFUy1NSXZ2Rko3Wk9vLXRTclRFVHdlblIzOEJhcmc?oc=5",
           "published": "2026-12-19T02:15:58+00:00"
-        },
-        {
-          "title": "বিচারকদের ৬১তম বার্ষিক সম্মেলনে যোগ দিয়েছেন প্রধানমন্ত্রী - AmaderShomoy.com",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SVlB2OXdsa0lPeXc1cTVTVWo3VlpFZnlUYTdGVzhhQUxtUTY0dkY5NF9Ld2VJWGlETS1nUnNkSmJZRGRsdzlmVmw2S2tndk1ILXZWX2RLLUZZYldJZHRnelVB?oc=5",
-          "published": "2026-12-19T06:05:00+00:00"
         }
       ]
     },
@@ -990,7 +974,7 @@
     {
       "domain": "campustimes.press",
       "status": "seen_in_rss",
-      "article_count": 100,
+      "article_count": 102,
       "sample_articles": [
         {
           "title": "আইইউবিএটিতে যথাযোগ্য মর্যাদায় মহান বিজয় দিবস উদযাপিত - Campus Times",
@@ -1034,7 +1018,7 @@
     {
       "domain": "news24bd.tv",
       "status": "seen_in_rss",
-      "article_count": 91,
+      "article_count": 88,
       "sample_articles": [
         {
           "title": "পদ্মা ব্যাংক বন্ধের প্রক্রিয়া আরও এক ধাপ এগিয়ে নিল কেন্দ্রীয় ব্যাংক | Padma Bank - www.news24bd.tv",
@@ -1042,14 +1026,14 @@
           "published": "2026-12-19T17:23:00+00:00"
         },
         {
-          "title": "সৃজনশীল অর্থনীতি বিকাশে শিল্পীদের পাশে শিল্প মন্ত্রণালয় ও বিসিক: শিল্পমন্ত্রী - www.news24bd.tv",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XQl9rNnhuakc5TFFja016azhoX2x3WWxqd0dJZVFTRURVaXFMV1FYSlBQc2lVV1RYemVuXzJPa3J2TkR5ZnNOdWZGeUpuUUU?oc=5",
-          "published": "2026-12-18T16:43:02+00:00"
-        },
-        {
           "title": "বাংলাদেশকে বসবাসের প্রথম পছন্দের দেশ হিসেবে গড়তে চাই: প্রধানমন্ত্রী - news24bd.tv",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ST3ZoQlpCdXl1b3o2LWN4RXFKaWVPT0tITE45aERReVJ3ZXFBUmhOaWU5TjRrQ3pVZ1VlUmwtWVlmTEpJdzBGZmJwRjc2MkE?oc=5",
           "published": "2026-12-17T06:04:45+00:00"
+        },
+        {
+          "title": "নবম পে স্কেলে বেতন-ভাতা পাবেন এমপিওভুক্ত শিক্ষকরা - news24bd.tv",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MU2FqcnJ3bnhlVmJzNXczTFV5RjdBQXJUbXh5OEtocm0yX3V3N0J2S2FVUFZzQjdOUzBodGIxNUFpQ2VnN3B3RU1zWUJyZzA?oc=5",
+          "published": "2026-12-17T18:31:05+00:00"
         }
       ]
     },
@@ -1074,7 +1058,7 @@
     {
       "domain": "newsjournal24.com",
       "status": "seen_in_rss",
-      "article_count": 4,
+      "article_count": 5,
       "sample_articles": [
         {
           "title": "আজ ভোলার সাংবাদিকতার পথিকৃৎ এম. হাবিবুর রহমানের প্রথম মৃত্যুবার্ষ - News Journal 24",
@@ -1087,9 +1071,9 @@
           "published": "2026-11-21T08:00:00+00:00"
         },
         {
-          "title": "ভোলার দৌলতখানে নিজের স্বপ্ন নিজেই বুনছেন কামরুন নাহার - News Journal 24",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sNjZhc2MxNzlOREdaeDllam4xVUIxVk5wcFNYUVpROVU1OFAtQWliWnBYZUJfZHdlX2FvTWlyZkdnTWRub3dvSzBHb2xJMkVKbnRTZnJzbHJHR3JReS1jTQ?oc=5",
-          "published": "2026-11-29T11:36:00+00:00"
+          "title": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ - News Journal 24",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Y0NxSnU0cXZER1l6OVNaQkpvNWh4Z0pXUGtpWjFSX2FiYVhkanJmaWEwMi0zdFdkbVBETWRfS1g3SjR1NWtCa01OQmVRaWRSYmFoVzZzSWhGaG8?oc=5",
+          "published": "2026-12-19T17:43:00+00:00"
         }
       ]
     },
@@ -1111,8 +1095,8 @@
         },
         {
           "title": "Single News - jugobarta.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0tubThEWVBQTy1keEN4SnloZGlSNUtDeWxCWUMwSFVkR3FCUzI5OF95Y1B0Tlo1NU0zNHIxUldMZWIyakVQRXdoRF9DTkJjTDVQVHV3UzQtcURacVQ0VENJbWh3dXdRS3JLWjUxOHZTZ0RxcmJYaXJZbXU5OE9XU1FHTDI3QXFaYzVyR2VfaEJES3JCbmpadkpDWGtEOUpS?oc=5",
-          "published": "2026-12-14T14:05:10+00:00"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjlCZ3BaSUsxLUI0ZXdZTUhueDJkcVptN09YNXV4a21TU3NZc0JGamI2ZzNQb1NZbnI2QjR1QWxZeHpKY3hkYkUxYThxVXNWaTkyZnV0emJfOFdicW5CQlUyRmxlblliaUhES1lYUEtOY0RJcGU3dExrQUtqakJWVktmQjVJc0dkZHZ6dDNmMm1DWnl0ZUYtdUFyUUR2OHdq?oc=5",
+          "published": "2026-12-19T22:56:13+00:00"
         },
         {
           "title": "জিন্দাবাজারে আল হামরা শপিংমলে আগুন - jugobarta.com",
@@ -1127,11 +1111,6 @@
       "article_count": 100,
       "sample_articles": [
         {
-          "title": "পিকেএসএফের প্রথম ব্যবস্থাপনা পরিচালক বদিউর রহমানের স্মরণসভা অনুষ্ঠিত - TheReport24.com",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xN3EzeWRkOWY5TlhyZ0R6SG1uUTlNWU02OUlOZk9ZcE5KeDdpV0V5U09EVy1UX1BKcmJ4U3l6MHJzMUNiai0tYlRySlA2NUplVDRr?oc=5",
-          "published": "2026-12-03T12:57:00+00:00"
-        },
-        {
           "title": "ইআরএফ বেস্ট রিপোর্টিং অ্যাওয়ার্ড পেলেন বাণিজ্য প্রতিদিনের গিয়াস উদ্দিন - TheReport24.com",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54Tl9GSVY3T01HRXo4WHh1Y2tOS3lneHJ4aVVPTUUzMW9sY0tRVUR4Nmg3bmJXN3hkazZTcVVKNllNOVc5MDh4cFVnYnZWb1BtMHFoYQ?oc=5",
           "published": "2026-12-07T00:59:21+00:00"
@@ -1140,6 +1119,11 @@
           "title": "২৪ ঘণ্টায় হাম উপসর্গে ৫ জনের মৃত্যু - TheReport24.com",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoNXUwWlBERHV5YWUyQ1hEMWo1MHg2VENzWEVqWjZVdnZQWE9UTzYxNkFLVlJBN0tjelhZcWcwMUtYaURJUnNjcjFmcm9KQjFORERfMG9ucw?oc=5",
           "published": "2026-12-18T16:13:00+00:00"
+        },
+        {
+          "title": "জাতির শ্রেষ্ঠ সন্তানদের শ্রদ্ধা জানাতে জাতীয় স্মৃতিসৌধে জনতার ঢল - TheReport24.com",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWTF5UzZIcTlYYWR3V1ZlcDJJa0tETDNBLWc2dHB0WmZJSnVrUWpFeEpqa0s5RlpJMTZWVVcxNjlhUFJhM0pGYS1FMi1neDhHclJHdml3YWpVdw?oc=5",
+          "published": "2026-12-16T06:16:00+00:00"
         }
       ]
     },
@@ -1177,6 +1161,11 @@
       "article_count": 100,
       "sample_articles": [
         {
+          "title": "কাইলি জেনারের শীতের সাজে কালো রঙের দাপট, সাধারণ পোশাকেও আভিজাত্যের ছোঁয়া – দ্যা মেইল বিডি / খবর সবসময় - Themailbd.com",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85T3loQXBsNHNXZ21oQU1vMmZIUkJNUFF2RGpyLXBZRF9hZWpXS243OUF6cW1WVWdPYVZQQjJoWXdHdWY4N3V2cTBnV0swN3Ixa1E?oc=5",
+          "published": "2026-12-19T16:28:07+00:00"
+        },
+        {
           "title": "দশ বছর দায়িত্ব পালনের পর জাতিসংঘ মহাসচিবের পদ ছাড়ছেন আন্তোনিও গুতেরেস – দ্যা মেইল বিডি / খবর সবসময় - Themailbd.com",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXpMMVhlRGVaMUVlV2RCRmVnbmU3OUhvNWdVWDlicDNNcHRnblR5Y3FFcy00em5UQU9HX0d1WkFZQWZURmVxcklFRElnS1Y5Tk45ZUZXQkJDRlNzNmd3X2JLYjROaGhVamhKSE9QZzZPNkkwcFhER1JaZjVsQ1lhcEJ6UFQ5ZUxyamhBdmhvVHhDaUphTUE?oc=5",
           "published": "2026-12-15T11:43:25+00:00"
@@ -1185,18 +1174,13 @@
           "title": "সীমান্ত সুরক্ষায় হেলিকপ্টার ও ড্রোন কেনার উদ্যোগ নিয়েছে বিজিবি – দ্যা মেইল বিডি / খবর সবসময় - Themailbd.com",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFZGY1ZyU2c1YVprTjdxcV9UWEUxLXo3R0tZSWZlUUxfYjVYWDBKNGhKVXN1VldXWTJma2VBNGtscEQzbGlDYUJzYW44SzhROWd5YlhHNmJCeXU3dHFNYnhVdld1dXl4dnNQRmFBaUoya2VEZmpEWDZpdWZKMGhCdlZVN01jWVBYOFowQ0xYMEFpNnUz?oc=5",
           "published": "2026-12-10T08:00:00+00:00"
-        },
-        {
-          "title": "পোশাক দেখে মাতৃত্বের অনুমান! টেলর সুইফটকে নিয়ে অনলাইন চর্চায় ক্ষুব্ধ আন্তর্জাতিক গণমাধ্যম – দ্যা মেইল বিডি / খবর সবসময় - Themailbd.com",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zRU1BLTFaSjRnd0FVUE5mbGxKYmlMWTFZQzJ0ZDdobmhLVkJ4cGJBOERsaVJyY3hQRXNIMzBPZGVYQmNQN1RvdEQwTTA4RU10ekE?oc=5",
-          "published": "2026-12-16T16:14:55+00:00"
         }
       ]
     },
     {
       "domain": "bbarta24.net",
       "status": "seen_in_rss",
-      "article_count": 95,
+      "article_count": 98,
       "sample_articles": [
         {
           "title": "টেকসই অর্থনীতির জন্য ভারী শিল্পের বিকাশ অপরিহার্য: স্পিকার - bbarta24.net",
@@ -1204,14 +1188,14 @@
           "published": "2026-12-18T13:41:00+00:00"
         },
         {
-          "title": "bbarta24.net | Online Newspaper in Bangladesh - bbarta24.net",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNzBHeGh0ZTlTZGZiR1hxYVRKYVRmcW5DWnFMY3RqeldyeDV1cEl6V0xvWXdoVjNtclNJVVNHOUYxLUxmRnB4WHI0NWxoQy1FSEJjSXFCN3JDQmFZbWQtWQ?oc=5",
-          "published": "2026-12-13T13:05:24+00:00"
+          "title": "জুলাই সনদ অক্ষরে-অক্ষরে বাস্তবায়ন করা হবে: মাহদী আমিন - bbarta24.net",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PX1FocklLTmVmVkJaQnNwSS14Skt0WVZXSDV0WHhYRHFyRWwxd2ZsbllMN284dF9OOWxPSVNqTHJzNzRmU0NCYUdQTWRaV2RnYlRKR05KUjY?oc=5",
+          "published": "2026-12-11T08:55:00+00:00"
         },
         {
-          "title": "bbarta24.net | Online Newspaper in Bangladesh - bbarta24.net",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ub3FQc1A3a2tOdGRobXBpR0s5V19TNUNsNmRIcURyeWZobG5iNnZyWWo2Ti14RlQyVUxnMnczRHFPd1RxbkMyZ0lIaW9OMGJkVUo2T1BLdHVnYUx6dHVtbg?oc=5",
-          "published": "2026-12-14T02:02:46+00:00"
+          "title": "কুষ্টিয়া মহান বিজয় দিবসে শহীদদের শ্রদ্ধা - bbarta24.net",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EWTljczZjSnVKQ1BGbko5WEZxSFVKNHB6dm1mNUJMNE1JSUFGMjJKQzNBYi04al9lWkVUUTVGNVR5MEZoSXpsTk1KemItNUt6UW9VbURyS1c?oc=5",
+          "published": "2026-12-16T19:09:00+00:00"
         }
       ]
     },
@@ -1230,7 +1214,7 @@
     {
       "domain": "timebanglanews.com",
       "status": "seen_in_rss",
-      "article_count": 14,
+      "article_count": 12,
       "sample_articles": [
         {
           "title": "ইলিশের আকাল কেন, সংকটের কারণ খুঁজছেন তিন দেশের গবেষকরা।* - Time Bangla News",
@@ -1238,21 +1222,21 @@
           "published": "2026-12-16T17:55:44+00:00"
         },
         {
-          "title": "পানির বাজারে মূল্য কারসাজি, ট্রান্সকম-কোকা-কোলাসহ সাত প্রতিষ্ঠানের জরিমানা সাড়ে ৬ কোটি। - Time Bangla News",
-          "link": "https://news.google.com/rss/articles/CBMi1wdBVV95cUxPcjZ5UlJzUzZkYzh3NUdZdFdHbV9zWFhjT1UxTDlMMm9mUEZLbDRTVEtVSm5ScFNSV3NMbGlOMHRPX0R6blJRUXBiQWlPd3prR05zb3YwczNUMEJ4aUwzSmhSWktlZUFmbV81Q005Y0pzRzRnLXRZTEhaRDU4TXp1REhVc3VlRHpLdEhiYjBKMUViVEVsRFlrSkFnNTZ2WW9RUlZTSy1VUHdQQVdIN0pONDU2MjdUelQ0WVc3M2tHanJRSDBvVkhLUlFTaWt6NVB0TVhycEdENi11YXI0ZXp5cGdva1BWT3dEM3dwNXI1enF2Y1FtcFB1NjZtbXFfVng1WFpveTd0dEV4YnlJZmUwTzV1RklUYWtnM2Y0aVZaWXRPV0hidnVCRk01UFdnbDYyZ2QzcTlmemt3RjBEdGxZdTlSYnNqclhReXU0SUdHUXg3TzR6ZkFvZlJGUTNCcnJOLU5PQmJCdVdmblIyMUJfQTh3TkZjVEtXMDRfZGxHNW1wT1BmVU5CdmRpNzVIU05SZVJBWHk4V1dTeFhNZDcwYmc1ZzluODdhWUI3M3pnVzJRN01EY0pQZno4UlBFQ3FoRkRWMmQtUWhqYURjSFNxTlc2Y0phcFQ0VTNKQzV6RlVIUEtmNUNxdWluN1gtWTN1Y2h1S3RoX0IyUkhFNmFwdmxNMHpPcElFbHQyYXRuZEc2bTN5T204cWZVMWJZbTg2RzRIb1JidlVTSFVNWUZFRFAtX0gwT1lQUTh3Vm5XYWhtd2IxVm9vcEtwODNvYzhOdHUySFZ3S3BLMnFVZnZwT01KR3lnaU5IaGpiRklHOHIyUm4tRGhpa3VMREFtV2ZzOTI1UkNQWjFVRFhMbDBfX2dkTlpvYVBVeE5UaVRPa3d3WDV6YUZIV3MzdXhpY0NNZko0a0t0aXRxWERvZUJJTWJSeG93MWMtVWdQbTdpVDhkb0N5UXBzcVNkdHQ0MFpOTmtJVmdZLVRXamFaeGQ0a3RCRlgzNFlodDFJd19XdzFvOXZzXzJ5dEMtTzVnWTNKem4taXBGdmFkRWdwaFB0YXlRcVBQaDVjOFZySVd5Ulc2S3BVSzVUVF9yN2NOSDFIXzlwSXRUY0pnLVZYbk9qYllTZFlKdjE2WjlBM1pVNU5aRi1VVnZVOTlIZEowM3gwQVk1c1h2VElDN0hXamN2cWZ3MWZhZzhKazhPLU9MR2NNWkhzcVNjU1J2aFpiSTV2MHE1NDdoeGdFSVVKUUh5Z1BhNDhyczlkN0twLV9NVVVVRWdESFV3aDJRYU9SN2V6TzBwQTM1TQ?oc=5",
-          "published": "2026-12-09T14:09:59+00:00"
-        },
-        {
           "title": "বোচাগঞ্জে ট্রলির চাপায় প্রাণ গেল সাইকেল আরোহীর - Time Bangla News",
           "link": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPRDlTT3RqNlVqQUJrV3lIanUzWXFPaU5vdTRDRGZMY0xYRjl4cUo0bzB4cTF4ZU15bVhuSkxhX3N2QjZ5N0E1MUctV2t3QUhiLXR4eHVuN08xWTktQlpuU0xVeGlsNzRiRTNZVmp5TDV1elB6ZzRvakFFcnE2akxOcm1Cc1pGakplMC1nWUhIc2k3emJvbG9JQU5COFZIemlNSnVqcjZVODhOejR5OW5xUDJGZ3AwQnhFbWxkMl9mYkFVNWhmcTVIZ0xPdVNncXVOdzNXMHhIXzZzUFg2T2ZQemJiU2FXWlUtX0FzSFpYS3Q0UWJfYVhPTjIyWk1sOVhTU1lSeFAxekZncGEyYVJrUjF0bnVQbWU3U1JZSWdnRnctNjJZbWJfUV85SU1kd1c3Mi1QSlBzSGs0dVVjbTZIcWZyNmFoc1UyYTFhYnljV0plc25pMkFHUHU1S2NRa2ZNVnVXekJoUE8zUU9YXzRlcDdqa1dIQ0RuVW8yYWR2eFM2WlJGaS0wMjhBZlREbkZTY3NGaWF4Umw4N2xUSTNqOG9YUk5sQ0xXbFZ2OTU0aXBVTEwzWkR1X3NFZkZwbzlhYlktSkg0TDZNeEEwTDFQTXpFNEJjNmw3cUM5NjFLNXIxNjhOQ2VLSEgzMDkxNW03V01LSjIyNzY1eTVvZ19WZzNJaVN5NWlwMVBwRkc2cV9fcGJ2WGRienhoMVlzMEpOTWo5cmpQbHlzTTU2d1VkV3dQbVhzNTQwZlJn?oc=5",
           "published": "2026-12-09T10:34:34+00:00"
+        },
+        {
+          "title": "তুরাগে দুই দিনে পাঁচ মরদেহ, মাদকবিরোধী অভিযানের পর রহস্য ঘনীভূত। - Time Bangla News",
+          "link": "https://news.google.com/rss/articles/CBMi6AVBVV95cUxOTGJ4OXhUb0tVWmxQc3NhTXczR0F0dWNvNWVibzBBSlR1anZMblN3QVo5aEljRGxZNGsxUGxGYjVPU1FYYlV2aVVFaFRfREdEQWh2S29XQXVpWnpkcGRIblQ4emRwQk5hSHc1RGUxMnNsMDhpMTZaVFhJLXl0Z2hNUXI2cGVuY0drMjlQWWIyRkhzTUhiMU5Sd1BQMTgwVXRBeXpkNnM5cEZMcFd2UWtKeXlSUGMtRjVwS1dXVFBiR0FlSF9Pd3ZRcC0tcDgxTUltd01wdE56WlZ0ZnBlOW9Sckx1WWNzcnFTSzQyeXJldUFuRk9vU20tTXZKTHUzdi1jZk5Ea05McFlOdTZ0NTc2VEllQTd5Vnp5WUd1cUk4Tm5BT1paX3VYbEtMcmlBX1NCS3FzdDhxQ0FZd0VGbm02aFdxZnlQcnRYeURMRXBRanZ6d0RFWjVJUHFUUUhxSmNEQk1DdXVSLWNLaWFZUDRoWUZwaVpzTk9BYllCUkNWN0drLWJoVkJMdzNqLV9YaDc2YzVhUHZxTUUwRThlR0VKUnpXblRvVjdfakNybkNjTnlnOFBteV9uSmY3ZWZ5T21JM1Nmb2FVeGRqUm1xOXV6aUk2SWExbVd0enFTakdYU1hOTDJINkFoczF1WlJvQU9IUG54aTU4ZHd3N0RmRWUtbTFqWjdNd1ZEM0d6d0xfb3J0eFFVS3VxdE81YnVwZ2duVW9VS0gyalh0R3F5OGl3a0RBaG1rN0F5bEh3NVFYaTQ4RUxhWEZvRlc1X0MwYk5WbVlMb0YyZkZxZlQ5aThLTkJhVjA2bXB4T1NFMTRyRzlad29VNi1IZUxaZkVZZVhsTFJKM0FhYlR6RkFBek9xSzBybzlXRE5kbDRjUTB4cFVLemp4cWkyYTdXVURlejNnSGp1T1VyYVVSdTVCWnJtRmpXTEJwWDlOUXdpcjc0YXozTFJQa0YxMUJTUjhqQXFzTnZRZ19KSEw?oc=5",
+          "published": "2026-12-08T08:21:22+00:00"
         }
       ]
     },
     {
       "domain": "greenwatchbd.com",
       "status": "seen_in_rss",
-      "article_count": 80,
+      "article_count": 81,
       "sample_articles": [
         {
           "title": "Bangladesh, Greece discuss expanding labour migration, employment opportunities - GreenWatchBD",
@@ -1318,7 +1302,7 @@
     {
       "domain": "bartabazar.com",
       "status": "seen_in_rss",
-      "article_count": 107,
+      "article_count": 104,
       "sample_articles": [
         {
           "title": "গোপালগঞ্জে নির্বাচন অফিসে তালা, নথিপত্র-সরঞ্জাম লুট - Barta Bazar",
@@ -1326,14 +1310,14 @@
           "published": "2026-12-17T00:20:00+00:00"
         },
         {
-          "title": "বীর শহীদদের শ্রদ্ধা জানাতে সাভার স্মৃতিসৌধে মানুষের ঢল - Barta Bazar",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUWEJPbjJaM1dKT3owX0ZxdVFqOVVyRkpPazdNSGtKdFlmLVlfcno2TmNadlVOazFNNjJRUC1Oel8xQllsUktsX19Jdw?oc=5",
-          "published": "2026-12-16T05:33:00+00:00"
-        },
-        {
           "title": "দুই মাদ্রাসাশিক্ষকের সঙ্গে নারীর আপত্তিকর ভিডিও ভাইরাল, এবার সেই নারীও পুলিশ হেফাজতে - Barta Bazar",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYZEhLYTFvcE50WWJwMnFsRml2QWRPekFvSDctWFozN0hpa2xlTXVPenpnWDVTZzh5dDN1d2F2MzNjX1RFWE50R1JkUQ?oc=5",
           "published": "2026-12-04T08:00:00+00:00"
+        },
+        {
+          "title": "কুমিল্লায় চলন্ত স্লিপার বাসে আগুন, আহত ৫ - Barta Bazar",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tMlRrS09rTjZHa2Q4bzNJOS1jYl9kdi1TU29OUWU4U2VjbFJuZlNlend1OHhQUTM2VDZyZWI3VjgwOFNXVE5ZeDg0QQ?oc=5",
+          "published": "2026-12-08T08:00:00+00:00"
         }
       ]
     },
@@ -1358,7 +1342,7 @@
     {
       "domain": "abnews24bd.com",
       "status": "seen_in_rss",
-      "article_count": 99,
+      "article_count": 100,
       "sample_articles": [
         {
           "title": "সাংবাদিক মীর আফরোজ জামানকে হেনস্তা ও হুমকির ঘটনায় ইমক্যাবের তীব্র প্রতিবাদ - abnews24bd.com",
@@ -1380,7 +1364,7 @@
     {
       "domain": "ournews24.com",
       "status": "seen_in_rss",
-      "article_count": 31,
+      "article_count": 32,
       "sample_articles": [
         {
           "title": "বর্জ্য থেকে বিদ্যুৎ উৎপাদনে আমদানিতে শুল্ক-কর অব্যাহতি - OurNews24.com",
@@ -1414,7 +1398,7 @@
     {
       "domain": "latestbdnews.com",
       "status": "seen_in_rss",
-      "article_count": 17,
+      "article_count": 16,
       "sample_articles": [
         {
           "title": "ঢাকায় দূতাবাস খোলার প্রস্তাব খতিয়ে দেখবে পর্তুগাল - latestbdnews.com",
@@ -1458,7 +1442,7 @@
     {
       "domain": "lalsobuzerkotha.com",
       "status": "seen_in_rss",
-      "article_count": 51,
+      "article_count": 54,
       "sample_articles": [
         {
           "title": "একদিনের সফরে আজ চট্টগ্রাম যাচ্ছেন প্রধানমন্ত্... - lalsobuzerkotha.com",
@@ -1480,7 +1464,7 @@
     {
       "domain": "bd24live.com",
       "status": "seen_in_rss",
-      "article_count": 715,
+      "article_count": 712,
       "sample_articles": [
         {
           "title": "শিক্ষার্থীকে চুমু খেয়ে এবার বিপাকে ক্যামব্রিজ বিশ্ববিদ্যালয়ের চ্যান্সেলর - Bd24live",
@@ -1508,7 +1492,7 @@
     {
       "domain": "vnewsbd.com",
       "status": "seen_in_rss",
-      "article_count": 59,
+      "article_count": 57,
       "sample_articles": [
         {
           "title": "একটি আন্তরিক প্রশংসাই বদলে দিতে পারে সম্পর্কের সমীকরণ : ভালো রাখে মনকেও - vnewsbd.com",
@@ -1521,9 +1505,9 @@
           "published": "2026-12-17T08:38:23+00:00"
         },
         {
-          "title": "৩০ ডিসেম্বর দেশব্যাপী ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড - vnewsbd.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNczZjNF91VEVzMFVtZXVWdE5NT2twak5QX0xrQWJQdXE0ZjhlV2RCR0pxdERQbFJ3SVJfNl9FTngzUURlNHV0SFNmYnNJZFdRWnpvV0ZlV2ZheHZ4ZG5jRVB3RmpPWW5QSmgxSVFxdzM4RTd5d0VTN0tPRGpCRDBIOFpveEZ5OEt5SndXMjNrMS1JTFBLcU5Eb1BOOHMyRVZtbks3aVdvcjdvSHpWQWVlRTNFSVRBLVhnUExZMnJaT0xTd3BPenYyS3FybXZ0cUR1Rmdxel9CamFreUVqR0tkVjl4clVIdHlvZXBJYnRjYWxmY2JwXzdWbDNoamU0amFJTjhlNy0xOWozNG9RdGtVSE5pVnRYdFhWQ2FpdXFXc2R3M2NPQkV4MHQ1OFpJLURtTlNiUjBxay0?oc=5",
-          "published": "2026-12-12T08:16:01+00:00"
+          "title": "টেকসই উন্নয়নে সমন্বিত গ্রামীণ উন্নয়নকে অগ্রাধিকার দিতে হবে: রাষ্ট্রপতি - vnewsbd.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQUmRrNjBLRDZ6SUdfWHQzcUMzZFhnMDh3SkoyREIwVE1rMElaNWVmRVNFcjJocGp1aVJRVUUtWnM3NWc1UURoZUhwZXhoVWlRTkkyb3hJMGllWlkzMk85alZ3d0RRZ2JIQ1J5VFo3bnc4cXBzYUZYSThMSmVGOUt3NjFUZGtMcHctajNDOThzQXFhb3kxMUNvbHVQSTB4Vy11ZEt4SmZ6M29RMnAxb05iTkJyVHp1Z2U0OTducFhWRTh5Sjc0bU5VanFYSnFObHlESkZ2NFZKTWM0VnhIVmxDakFqQ3pEWFNJX3lrUjlVVHNOWFg5QXdfanBzTEhNVlF3NXVhaTY4RkZQaUNHMV9UUmZlZHZNVExLZDMwb3l5TDItNjJBUGg4ZzJwZjJicTYxMDB4ZEZKelM?oc=5",
+          "published": "2026-12-17T08:40:17+00:00"
         }
       ]
     },
@@ -1605,9 +1589,9 @@
           "published": "2026-11-26T08:00:00+00:00"
         },
         {
-          "title": "ডিবি মতিঝিলের অভিযানে যাত্রাবাড়ীতে ৫০ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার - ডিএমপি নিউজ",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNbFQyYnpRaFlULTdMeWg4SWZyQjVnQ3Qzak03V0VkUk9mUjBLM3RuaU9BOFRGZFFUZnZVTEhhdHFDc25YRHdJQ25QV3FZTUdzS1RWanVETnlQNEFXcmY3cjc2c3VaQTFoNzFxMXJVSUZoNl9xeDN2bld6TExIcmV4d3d2cTFKcEZJNE03VGFQbU0xZGNyVENfNVRMSEg1ZzZRRUZQWmFSOEVPRk5USjBXVzlqazF1WTFIVjRMUHZRNThXVmVrQkp2MHltcnBESkVHNXg0T3dwUXFiaVhROEtJMGVpYWVHOEJ2WEVMRDZNWWMwb2N1aS10UnJIOVAzLWt0T3I0RnJpVk9ScnlIX0ZXWVBZalBwMERrLUlER0JBTGhYVFNieUxFSnRET3ZseXhaYm8xdXAwWUJQdGc?oc=5",
-          "published": "2026-11-23T08:00:00+00:00"
+          "title": "08 | December | 2026 - ডিএমপি নিউজ",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HSWdRZGhGUm1OTE8wUDRoU0djT2dpUVpWRmZkLW50T0RLa0tXUl8wcE5LNDJhTzZvbkJURkRKMkl6Z2hqT2c?oc=5",
+          "published": "2026-12-08T08:00:00+00:00"
         }
       ]
     },
@@ -1620,7 +1604,7 @@
     {
       "domain": "somoyerkonthosor.com",
       "status": "seen_in_rss",
-      "article_count": 100,
+      "article_count": 102,
       "sample_articles": [
         {
           "title": "ঢাকাসহ বিভিন্ন জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন - সময়ের কণ্ঠস্বর",
@@ -1642,7 +1626,7 @@
     {
       "domain": "arthosuchak.com",
       "status": "seen_in_rss",
-      "article_count": 101,
+      "article_count": 103,
       "sample_articles": [
         {
           "title": "ডিএসইতে এক ঘণ্টায় লেনদেন ৩৫০ কোটি, সূচকের মিশ্র প্রতিক্রিয়া - অর্থসূচক",
@@ -1664,7 +1648,7 @@
     {
       "domain": "sunbd24.com",
       "status": "seen_in_rss",
-      "article_count": 100,
+      "article_count": 99,
       "sample_articles": [
         {
           "title": "অধিগ্রহণ হতে পারে রিজেন্ট টেক্সটাইল! - Sunbd24",
@@ -1672,14 +1656,14 @@
           "published": "2026-12-19T12:46:39+00:00"
         },
         {
-          "title": "১৭ ডিসেম্বর ডিএসইতে চালু হচ্ছে না স্ক্রিপ্ট নেটিং - Sunbd24",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB4cGMyQkJnclhkMFlZdmEyR0k2M0ZaWTE2Ti1ETkt0NHhTNnBUZmZtbEx6bE1LTUYyTVNXU3VDWkw?oc=5",
-          "published": "2026-12-15T09:00:03+00:00"
-        },
-        {
           "title": "অনুমোদিত মূলধন দ্বিগুণ করবে উত্তরা ব্যাংক - Sunbd24",
           "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05Zk8tZEs4aUFHbDR0b2diTmVhd0hYVzVjNEVYZ0ZUeTdLckdFZWxaTnQ0ZGpGS19zVWdjaENCTVc?oc=5",
           "published": "2026-12-15T04:22:14+00:00"
+        },
+        {
+          "title": "শেয়ারবাজার সবার জন্য না - Sunbd24",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE56cDRzSm9kR2w0U0w4UFNqcmhoSE03dm96MWpuUl9oZURyS1A5MVdqS1hqcjdBcl9FdllsSV91dXo?oc=5",
+          "published": "2026-12-06T08:00:00+00:00"
         }
       ]
     },
@@ -1694,13 +1678,13 @@
           "published": "2026-12-19T05:00:41+00:00"
         },
         {
-          "title": "জননিরাপত্তায় মাঠে ১২৯ প্লাটুন বিজিবি - Orthosongbad",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVGEtQzZ1MkJISEh2MDFrNmVkellpeVNfSklYVWNHZnYxNVFScy1oNWpTOGItcGtybmlBeGdiMWZ0cHZIUnJhc2JtZmViYmU5SlB5TTh3VFBMY1NzTEx5VDdGQmluUEVwdEdjRzIzUm5ZVmw4TTBHVDcxa1F3WDl0NDhVbmJEOTJ0STVzcjdYeXVZLWc1NW1aUlktaDRxS0ZHWXcyenRZVkdyb0pvZ210d21rMHdwX3hWY2xKQms4ZnNYT2M1Q2NXTHRuTjlGQUtUMXg2T1dkdklUMlFtbEpBMm92VFF1SEp1TTN1REo2WmZ3cjh4SERveVFoNTZsYlFoc0VVMUlYUjZXY0ZoZUtuUWl5TUVHR0J0VXEyd3JzZEcyaDJ2SVRnTXpjejNrZjlsYXlQWHE5cDl4SF9ROTJuNE9TNXRPRFBm0gHOAkFVX3lxTE0xWFBUT2g3WV9KMTlqRUJxa2hvOE1ncjB3LXZEbld0SUVZclM4aGV4YmJ2UHNyV3BfRHA3ai1WaTN6OFE5SlBWMjFMRnROSGN3bjBjVmNndVBOdmFvcHR3Z1duYTgxT0FLdjlFS2t6Z1VmVEdDLUhEOS1feVNkWGJKLUJHQWN0Y2V6YzIwX3ZmdU1VZ3FoUlhMa0hVd1lGTmh4V0t3LWRyTnRGN3QtNjBkWUJlZnRXYXRtZ0J3TmwyV1RPVC10eHh6YnRoVDlMSXo3QWZYYmluVFVCbHpSZWZYZ0t2X29ad3FTVG92Q0oybGFsWXhoeDktOEdoLXBLZElTM3dkMWhVV3JVbE5YaFR2QU9Tc254SWpTbmRaLUFUb2FOVXNCYkU1US0xYzFpNktja0NMZVhtTXZLS296a0tuejNMSGswS1RueWdyWEE?oc=5",
-          "published": "2026-12-13T05:29:34+00:00"
-        },
-        {
           "title": "২৪ ঘণ্টার মধ্যে ইসলামী ব্যাংক পর্ষদ গঠনের আলটিমেটাম - Orthosongbad",
           "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOUWotM0ZJbmtvOGt0V1dYR3RHdjN4U3FiLVNVbzJIZVF1dVRneUtyTElreW8yYWhIWEY4UEI5MHdZZXByeU8tWDFBTTZyblVjMEJjc1ZCVkdrZmpCWnIyZVpvaDZqZXNWS05OTVpfU3NMaHdLcEhEWmgyYjM0QmdoRXZMUk9kQWRjQXR1ajN5RmhiOXFCMDZNeDR2Q0paRTlwRHV1VGNRLU5sSWF2ZTV0SVU2VFJOTnduWVdxNkhzekc1Zk5qaU5oel9Cclh6UjdQNnhGRkZKVDlwZ1pDVmtGV3dRdno0bzJKbzB4Qm44MnpSdUEzVjJXWVFGb0RMSXVWVS00ZEloVi1aSGQyQXNaem5ITGJQTGNHbDRkcW1QN0JsU0tPRnJTMVI3UEs1WThOeU1XT2lJeGRadGZiZHkzbTJrZVFFTDRZMFHSAc8CQVVfeXFMT0lPS1liR2hYd2FUMkV2TWY3OUF4TTFEOU5ySWc0dGVJZ3h5NkUzdmhVOWdkUjRvWkZPODAzTnFmQWFEbHRNczNudjlLUmFKbC1EeGZZekNKN3dGcm1iM0M4MUVNeU5tQzNBQWUybi1mcTVYTUZoM0FWQnFCOUEtZDZvUDBQQ2g4YkkyVHBnbnJPdi1WOURXdkZqNUptenJOWGkySThDeXBCenIwSE9IN0VmT1NORXMxMy10M2tocjlQSEloV1pLQWczNTFSMk8zYllScFRIQm1aMzd2UTBfU0NIdHl5STBHSjBXakpidE5EdTdkY2JrX0hiN2RiY2psdFRzY0RiTDByb0ZlYWRQcGRHM0xSRERGc0ZZYmpEWXhwLTdXQ2gzVmJZUEx6NDVrY25NbnJucEc5eFlwWi1oS1VJeUhrWVVpMFFqY3JhTk0?oc=5",
+          "published": "2026-11-22T08:00:00+00:00"
+        },
+        {
+          "title": "জাতীয় ঐক্য নিয়ে প্রধানমন্ত্রীর সঙ্গে কাল বৈঠকে বসছেন এনসিপির চার নেতা - Orthosongbad",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOREJTOVdGODhOWURqYzR0R0FobGNKelc0eXYwajdqdEs1LVdCcmJSX0lrZGdaX0lncVM5ZWpEalFIY05pS2J0aWRhQi1zZ1ZMbHhpLTF0Nk9QTVl2UWdQMTJHQTZieWxSQ1dVc1EwOUd1ZjcwZFNLSFpBS2YxWEJuMFlKZnRMNE9pMXplRmNwaU4wbWRROUZtZDBlMjZ4QnZJejZNSFk4OFZ4WnRuYVo2SWd5RlBkcGlCR0ViUFBoRnQwMWJCempVaWR5THNvMHV1bmMtNEs0N2Q3a25mNmczOHVqeTRHVmUwbXRIWml2RUg5SFUtQzlkOXF1MTNhQjBnTnJlb3dnb0stWFBWakZ5c1FtV2ZDRXQ2Rk9SbzQ2UjU4Wkg0U1VGYTVaUklqR1JVOUNQZXQ2ZzczR3NWc29hVHNzM0N4bjl00gHOAkFVX3lxTE9lWHpSRG54NWZXdFY2RGkzZU5qSGNEeVJXUU9TU25maVVrekgxTWJPbEpCUDJYdGJKa29xcE5xRnVTeW9MNWhaakd2X2huZ3FLUnFiUkFTdW80YmVQMEJ1SDZHNzJWSFdzRzRmdzJBYXdZbTYzcGhzR081RE9vWmttaUZhZ0ZnSkdZOEJMSVpBdno4QmxoNEFRTGV4ZXBxRld6N0oyTktCZkxCYW1RbERuYXFiS3lDMVVFX3Nndk1MS0tsNms3WW1vOUpsVzZXTGd2V05CZVRNSnNtbDdBU0dKd2lmVE1JMkk4VzlObmduSWFwTEdod1h4T2J1LTFnTlJUcndJWHpRRjF1OVU3VW4zZG16MVZtaWtfYW1JeFRxU05hUDN2dThuUk5XVjJIQnJOaTh6eHFlUG82UUk5dlVDNzJ0UTYxQTM4SHB0WlE?oc=5",
           "published": "2026-11-22T08:00:00+00:00"
         }
       ]
@@ -1720,8 +1704,13 @@
     {
       "domain": "onenewsbd.com",
       "status": "seen_in_rss",
-      "article_count": 98,
+      "article_count": 99,
       "sample_articles": [
+        {
+          "title": "যশোরে বিএনপি কার্যালয়ে অগ্নিসংযোগ - One News BD",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9famxwb044cUhNUi1zTU1CNnVheGh0ZFZIam9nQXp5T1I1YkN5M0NyTWstUzcwejJiZ0EtekNqVGk4VWlkd0NNSDJsQkFnUnBkS1UtM09n?oc=5",
+          "published": "2026-12-15T16:30:59+00:00"
+        },
         {
           "title": "যশোরে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন - One News BD",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HZksxMTgwMF9RdUprU0thYWlFdlRMOVNGc3VEbEpxUmNGWXhqeXBIMENteGdtT01JZHRuUVpMZGdYLTFMSzU3SkxuMXk0cHU3NGZlQjh3?oc=5",
@@ -1731,11 +1720,6 @@
           "title": "এলপিজির মূল্য নির্ধারণ কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত: হাইকোর্ট - One News BD",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80LUswV0xRQTVzQmZSZTNRUndyRzR0TU5IUjd0ZFRIaFFlWVNJYW9SMDhTMUtva1M1VGFqVXJhbVNlclJFME5xLTg3bHRNRVJHYlJQWW5R?oc=5",
           "published": "2026-12-06T08:00:00+00:00"
-        },
-        {
-          "title": "যশোরে মাটি সরানোর সময় ককটেল বিস্ফোরণে, দুই শ্রমিক আহত - One News BD",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VSHpqaHlOV3NSX2lFcC1qbWphbUpEMDNQZWt6R1pjNnFBRHFhd2xFejFzdmJzS1BDR1dicXJMb05BNVdQUVpQdjRBT2M1SlE1aDhualpB?oc=5",
-          "published": "2026-11-27T08:00:00+00:00"
         }
       ]
     },
@@ -1751,11 +1735,6 @@
       "article_count": 96,
       "sample_articles": [
         {
-          "title": "লক্ষীছড়ি জোনের অভিযানে ফটিকছড়িতে চাষকৃত কোটি টাকার গাঁজা গাছ জব্দ ও ধ্বংস - দৈনিক দেশের সংবাদ",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFa3NiOHpJeDhoSkJDVTZTT21zMldVRmFBelJYc3pGbFR2ZkpOZUxxZFJUMHFIbkc3RnJXREJOYlN0Q3R6b2YwLTZmbw?oc=5",
-          "published": "2026-12-18T15:32:35+00:00"
-        },
-        {
           "title": "বাংলাদেশ খেলাফত মজলিস সুনামগঞ্জ জেলা শাখার নাগরিক সমাবেশ - দৈনিক দেশের সংবাদ",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sa1JreXRGMjRQUzFHRlRLUi1ybTFOSkpRU1V3dVpXZUZ4OHByWlEycXhIZldwbDdSZFc0ZDVQcUV3V1RkU0p6amRLZw?oc=5",
           "published": "2026-12-19T14:14:31+00:00"
@@ -1764,13 +1743,18 @@
           "title": "১৯৭১ সালের মহান যুদ্ধে শহীদদের প্রতি বিনম্র শ্রদ্ধা হাফেজ আহম্মদ ভূঁইয়া। - দৈনিক দেশের সংবাদ",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81VFI4WXI2c1pQbk1BWDRVNm5OTDlzT3VUSDFtRkhJYWxfVHRkYldSOXo5c2RoR2I4NC1wdExaZGV0UmliVUJ3LWZ2Zw?oc=5",
           "published": "2026-12-16T12:51:26+00:00"
+        },
+        {
+          "title": "লক্ষীছড়ি জোনের অভিযানে ফটিকছড়িতে চাষকৃত কোটি টাকার গাঁজা গাছ জব্দ ও ধ্বংস - দৈনিক দেশের সংবাদ",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFa3NiOHpJeDhoSkJDVTZTT21zMldVRmFBelJYc3pGbFR2ZkpOZUxxZFJUMHFIbkc3RnJXREJOYlN0Q3R6b2YwLTZmbw?oc=5",
+          "published": "2026-12-18T15:32:35+00:00"
         }
       ]
     },
     {
       "domain": "lastnewsbd.com",
       "status": "seen_in_rss",
-      "article_count": 73,
+      "article_count": 72,
       "sample_articles": [
         {
           "title": "অস্ত্র হাতে আ.লীগের মিছিল, বাসে উঠে খুঁজলেন বিএনপি নেতাকর্মীদের - lastnewsbd",
@@ -1778,9 +1762,9 @@
           "published": "2026-12-15T13:59:28+00:00"
         },
         {
-          "title": "বিএনপির কারণেই জাতীয় ঐক্য হয়নি: মনিরা শারমিন - lastnewsbd",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lRGY0M1MzQk1SeGx4UU9rRmh6UkdUeWFoZG1fTTIwNjZwTGRqbllMUi1BWkw1QjFSWU4xOTFlekVWaGpoakVyOTlmRGVycnhXY3F5N2hSUG44NWFD?oc=5",
-          "published": "2026-12-14T09:59:15+00:00"
+          "title": "চুয়াডাঙ্গায় আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার - lastnewsbd",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZUs2bUY5S2NzYTctQ0hMRWx6YktoVmtYTmNsQUhhQ0pEeVllU0pIUG1BRVhlZ3lEVDRHZkZYb1dYUmpKVkRCUEE5WDRVTy1BcUVIRU9XcTNWSmo5?oc=5",
+          "published": "2026-12-17T09:44:44+00:00"
         },
         {
           "title": "গণভোটের গণরায় না মানলে আবারও লড়াই হবে: শফিকুর রহমান - lastnewsbd",
@@ -1792,7 +1776,7 @@
     {
       "domain": "bangladaily24.com",
       "status": "seen_in_rss",
-      "article_count": 6,
+      "article_count": 7,
       "sample_articles": [
         {
           "title": "৯ জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন - bangladaily24.com",
@@ -1800,21 +1784,21 @@
           "published": "2026-12-17T07:42:28+00:00"
         },
         {
+          "title": "২৪ ডিসেম্বর পাঠ্যপুস্তক বিতরণ উদ্বোধন করবেন প্রধানমন্ত্রী - bangladaily24.com",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOaFFNNGZOX29OSTFZbjk5REd1SjBzZFdJWDVmWm5raHJqMGVNT2d3Sy1Ea2hVbWxLaXVEU0ZVMEVJQzdXeDR4bHZ6Znk0YnhxOVRYTzdIdzlzY1M0VnZDc3VoOUh3dUdGSS1Pc3lpNFkwaHZRRFY3a2NkM1UydU5yZmViMlBrUTNrUGpxOEx1VXpVMzAzMTZZdkZ1c0UxbTR5ckRfX1F1Rm1uWXdRc1pXdTVFTTVPRzdtaDl6YURCengtNjBNMXhhM0wza1VySGlkVFN4UGxrcVN4YlBVZUxma0ZqS3l6S3l2Q1kycnBaN2FPQTc4eFktUEZtRGdEblBqVUpLOU1IdUQ5TUZZb0lNOF9BUkVNMEVMUFV0QVdGVkt4RDFVUFVIVHotRkFnQXRza2hSZVhleEYtWHZRM1FOREN4T2o?oc=5",
+          "published": "2026-12-15T09:20:55+00:00"
+        },
+        {
           "title": "সেতুর নান্দনিকতা: প্রকৌশলগত সাফল্য বনাম স্থাপত্যিক অভিব্যক্তি - bangladaily24.com",
           "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdTRfQmNzVGM1a0V0NDNQVXdsRW5WdzlEMllYd25pemhYZWVFck9HWkdkYnI5bzRXWlJEdVlnbDFfRDRtclJ2NGpvaTUwNTRLOWxoQTc3bEhiQUtwSWE3WWZiQmNtODI0bVJRMVJwbEtfUkdDbkkxQjNfU3RmVWowMFdFdXVaOThHUzlzUmxpb2JxTFNaQ1VoYUZ2Yk9mOXl2T3FicDNxVzJpNERIRUkwLWctZ0VYU0l0bHJjUy1hbUJ1b19CUVBOSkFndTJSdXlQUGtpNDJ3THI3ak1ac0ZJUkNsek1wWGdFX09UMzhjTXU2ZEYwd3g5WVJmczNCMkRfbWpVWmpJWThfanlmWmZLM2NMQVVRQkcybng4YU8tLThYXzNpRk9CenowaDBuT2NJNVVzeXprODFzZHRSZFhKY3o4eW0?oc=5",
           "published": "2026-12-14T14:42:05+00:00"
-        },
-        {
-          "title": "বিভিন্ন জেলায় ১০১ প্লাটুন বর্ডার গার্ড মোতায়েন - bangladaily24.com",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQcUVlOXFuNVdLRUVoNmxXWEY0UWhKVmNaWXNZYlpCQ251aTViWng2S05RVXY5aVltYWdERndTVU1Zakpuc1M0QXpocDc4cjlKb2ZYY2E4dlY2dXAyWVFuMkdyd09KS3pyVUEyS0FJTFJpRnd0MmRzTUFkdUs1dU1NbEZLN2dKUVBmZzc3VVVHdlI5b0FpMndreHpWbThuaUt0NnFNd2QtX2NDWmQ5dFo4Mk53Yzg0RGk5Y0daa0dsaFpET2lSYlhMblE0U2wwNEp6UVJwUzJpeENGOXJneFhacHFfVkRxLVhITXU3RXU3ZGdtQnZFekJfTjVtVHItRVAtTElHUWI1enJqV2xjekVEMW1pY2RrdVBvTDZvNWZXU25GRmI0QmxIN1VpWl8xNVZwY0JpNUZhdm5CUEdKSjgwN0J2N3pYZw?oc=5",
-          "published": "2026-11-24T08:00:00+00:00"
         }
       ]
     },
     {
       "domain": "protikhon.com",
       "status": "seen_in_rss",
-      "article_count": 61,
+      "article_count": 62,
       "sample_articles": [
         {
           "title": "ল্যারি পেজকে ছাড়িয়ে বিশ্বের তৃতীয় ধনী জাকারবার্গ - Protikhon",
@@ -1836,7 +1820,7 @@
     {
       "domain": "bartabangla.com",
       "status": "seen_in_rss",
-      "article_count": 30,
+      "article_count": 31,
       "sample_articles": [
         {
           "title": "একটি হাতি দৈনিক কত কেজি কলাগাছ খায়? – Leading Bangla News Portal - bartabangla.com",
@@ -1874,6 +1858,11 @@
       "sample_articles": [
         {
           "title": "News Card Generator - খবর প্রতিদিন",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1cExNZENrYUJEMFhWeDdMNHB3VW9ma1M5NkNRMUlsX3FjNUZISjhVQWtSa0xrMy1SVTlDUFI5WDZQcENiQ1F5TFBTUWhSSFZkdU9acGpkUGZRX2taTDZXYmhEX0J4RG9zb21wTVBn?oc=5",
+          "published": "2026-12-07T11:10:17+00:00"
+        },
+        {
+          "title": "News Card Generator - খবর প্রতিদিন",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zRzJJY1NCREVaODdRcXdPRmQycWFZZF9vSjBaREZVbTVvVzM4eWlIX2xXZzhvNWFJd3ZENGJ0bS1USUR3ZmtpR181ZVJQbVlYSHZUZExNOTRHdWtfUHRmRUN3a1k2dzFnTVVjbVVR?oc=5",
           "published": "2026-12-13T12:26:03+00:00"
         },
@@ -1881,11 +1870,6 @@
           "title": "News Card Generator - খবর প্রতিদিন",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNMmxoQUd6Vzg5SWpUY2VDNHZZMzM3a1R6RmRrdWxQb0F1c1JpSHlGZVpMRElGa0VnNnpxeDhWaGRINWdLT1dtQ2ZnOEFBRTktcXB4cnFkVV92VW1LSHMweGlOSWppdjZCUzhCUERB?oc=5",
           "published": "2026-12-05T15:11:36+00:00"
-        },
-        {
-          "title": "News Card Generator - খবর প্রতিদিন",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iZFFQVS1WNFMyazctbjN1OHFhWEt5aFBjRXYwMnVDU181V0IzZW5heXVyRUdwdlV3RnpvRUtmLU9rVkxjWWh1N01UQTN4UG5XSmZZVmJpWmVOWXp5b3V3NXZoQVoyMmxYcVQ5cFF3?oc=5",
-          "published": "2026-12-05T08:00:00+00:00"
         }
       ]
     },
@@ -1914,7 +1898,7 @@
     {
       "domain": "dhakaprotidin.com",
       "status": "seen_in_rss",
-      "article_count": 83,
+      "article_count": 84,
       "sample_articles": [
         {
           "title": "ফটিকছড়িতে পৌঁছেছে ৯৫ শতাংশ বই,পহেলা জানুয়ারি থেকে নতুন বই নিয়ে শিক্ষার্থীরা ক্লাশে যাবে - Dhaka Protidin",
@@ -2042,7 +2026,7 @@
     {
       "domain": "mathabhanga.com",
       "status": "seen_in_rss",
-      "article_count": 93,
+      "article_count": 95,
       "sample_articles": [
         {
           "title": "১৬ ডিসেম্বর রাষ্ট্রীয় বিমানে দেশে ফিরতে চান শেখ হাসিনা - দৈনিক মাথাভাঙ্গা",
@@ -2050,14 +2034,14 @@
           "published": "2026-11-24T08:00:00+00:00"
         },
         {
+          "title": "বঙ্গোপসাগরে লঘুচাপটি নিম্নচাপে পরিণত হয়েছে - দৈনিক মাথাভাঙ্গা",
+          "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNUVJ6LWJSRzhlRS12WDhuRVh2b25NUmhWcXJkNDluUWRQLTd3SXFQTE5WUTFnNE5wVDgtZWRoMmNFR0EzWHRvaG5mN09KZE00RWF3ZDRGcGpzTW1mN0x2NHZpal9lUld4N0xlc2ROY1pxUkhuSnhaZDNNUnc1V0FueDZNb0x0Y3RFbjFyY0prZ2tmZXgxRUVWNkR4SzFQN2dNZ1AtbFd5ckN0ZWljS0RsR3NoTmtOZ2QwTGpIRXFNU3FFYThPdU1Ec0FXczJlb2NFSUVuOTF5QnJaSG9FcW42ZlpKWlFWZTF3SVFzd0pMTWI4cHBoLWpRRXFjaWVhVU1BTG9fRkctS1N1N1N4UkNpc1RHWVFWTmhVdkFSNmtweHpSanR3OW5NYW8tbXV3clFVY0ZIUGVxeksxeVB4bUhDZTZscE5NRjduZFZYTEVVbmRwcG1jdktKc216MWU4cVpqWkRmelNyNzlPVExLMjdOVlFzMjNnazZPNTJWamRKR3JSaGxDckhnQzd1b3dtZFlndWVpWTZ0WVZRVUx5Rl91MGV0cy1ORmVOaUNUX2NVYVFNMGFLcmRmRElmN3JEcUhCSldIWE1zLUU5blVLdzlxN3RGb1Q0WV9TU3BYSWM0cHJ4dXItS1JtT2liNlBiY2hmTGdqSkh4OWg2dGpiZ0U0LXdBUGgyWDFmQVFOazdmTENnd0FNTUktOVRWY1k1SmgwdFlmeGtlM2R5eUEtQUpwRDZiak5kS090anlFOFh4ZkNuRXlEeTdOTXZGQmZxNkwyR0FnbUJJUXRPM1JtblRxRVYzS3VMamswc1ZZNg?oc=5",
+          "published": "2026-12-08T08:00:00+00:00"
+        },
+        {
           "title": "আগামী প্রজন্মের পছন্দের বাংলাদেশ গড়ে তুলতে চাই : প্রধানমন্ত্রী - দৈনিক মাথাভাঙ্গা",
           "link": "https://news.google.com/rss/articles/CBMipAZBVV95cUxOdUprLW5mQXIzeFkzZG1ORlpWY1BiVUh4V28xRFo5T3lQbk9oQ3Izd2pzMjkwSDRWOXEyTHlaeWI3bEJBN1RSVVVaaURyeHhER3RrY2FGZ0djMEhrdXQzeWtka2x5dnBFcXp4enJrTzZ3ejlIQTczM0RiQlBJcEZoV2pQdzFKS2lFWGpDRmxwR1JELVZfeGJjWG5uVm5vZE82ZU51Vmx6Y2hxMHlGWVZyc1Y5VW9WcnFoYjRxY1o4bWF2YWJ0dGVrUjh2S1R0aVlPNEhraEdFblM2d2Y0di1fQWh0MjZhVHl6bWExZHFuSGQ3dkpQU2dnUXJhQnptcWQyemJZTWtRLTNHNHRTNzZqVkJZQ29UOE9pb0tMaV9SRnF5amdVeHdHbV9ZYktyZ3JieU40Um9vaC1qTTBMMURlaWd5WWl5QVZQM08zVXF6eGtwOEhwQ0hnZ0tUNVhmRGVJUDZwVXRJNGZjM2xlY0VkZlBJM2s1c2xUdDFzVWhSWEpSaE93am9XM3d3NGNNa2Y1N2R4a2EzQ3NReGNGalRuZTNnRTVmZGkwTlZXQ0dlUnMzME9QZHR0U3dmVUZmUmJWWEZYVEZ4dmNTaE9SdjUzUGpnejFxM0FxcDNnVkJFX011Nm0xZjJZMXl6QXhmMzh4c29sLVdwMjlDbFNaWjV1TGx0TEJseHdjLXRodzhnWXJ3dzljQjdVSlZIN25RMk8tS0FsbHFRS3Q0bkl1ZkNDWlgzVHNJN2I1NTdyX0VOcjhsaWNfdjVfNEozYk82VUdYMk9OQlRmeTJONUJyd0EweEMweE1RNU9SU2VmcGFJZl9TTnN1cDNZdzlCOXlDU0JUOXNaUlhub0NtTGxtdGVZejgzWC1vTjVZWXhKVGFEdl8tMmNibE44LWR3bFdvU0FsUlN3M1VaR3NCZUYtM0k2T055bHZXNHlPQ2Y1RWxYNDZZVzAwbjh5aF9uR2ZKdVFlcjZieTIxd1BsbXJoRlVkX0ljeUlpdlZsd0NZd1Q4cVlfcDJpSUVUTm11YUZRR1JvS0JXUEoyQ0FPS1kxVDBQaTAzdFE?oc=5",
           "published": "2026-12-17T02:48:00+00:00"
-        },
-        {
-          "title": "মাহফিলে বিশেষ আকর্ষণ ছিলো ২৮ ইঞ্চি উচ্চতার বক্তা মাওলানা ওবায়দুল্লাহ আফসারী - দৈনিক মাথাভাঙ্গা",
-          "link": "https://news.google.com/rss/articles/CBMikwdBVV95cUxPV0FLcC16VGwwaTJrUkpRRThtSXFvVWY1eUVDbm5iNVFhTURUTWxXeGdXWUdZOTdub0swZjZ4RjNoa1puaFBsRlBkVFVjUEthNHYxLUF4WFVIbExYaVJvYk5NZVlzMks3eE1ScUY0MExXTzdiUXZtZWVhNFJXUl9iNW90OXZLcWwyTUxMeFZrRGtsNGtXX00zS19FTTUtWWtMX1pKNzI5bk9PV09MMVMzbTVkUFFMSlFaMV9LbDl6a1hzVkV6SkJEOUtBaGplT1poVlQwSk5tQnl0aHlNdkkzdFhFTWFCVlZsdnN2R3duUGlXeEphVldpS1V0QnEzQ2toOFYtYkZBRUxjRmxQRDZzSi1GLURXQk0zdXczUHJjUDdESzhBRE1zTlBGSDVSUmZ5ZzNIcnNfUTBFQnpYSUdnQ1p1RUFSbXgxU0ZMUEN0bTZpOGNiYmowT0EwbVdzcFlPcG9pRG1SYklrUFBPdDRubHJ0RndHb0w0aHNWa1NXaGZCbWw0M2FJQWlsYmc5X2NUbGhRNDRsVjNsY2pJVFFuVG5RZF9SY3pUSGFSQTVjeE5hcmhfa2M0NnhkeDI0ZHIxcXdVNkE3YzdpMktJcVVCeG9BajdGX2pxcTdJV1Y5LU01MFlnT0swMV9NNm9zSWhlZURyLXFhcWl3N0tXc3dDc1NBYXJmek94RktBNEMzYkM3ODNBRExIWHZiQXhwQm5XQ2J3a2ZyckFpOEx5djk0RVhXVmstTlYxM0hWd3FFbEN2YWR2dTFBTDE3ekhVZUdPb1VwZzFEdjVGNGtfT0JmOG10VGhKbDBfdFFvTFdGVXpHME1rM0poOUpncDhiSDQyRWFEcWtHR3dwekRLTU9sS2NULXpGdk5aNkdhSXlPQW5KcDlpZG9PR0w3cEZpWThMNTJLbnZLZlBjcG84Y08wWjRBM2NyWFNrSHNFa09Cd3h6RjRpOVRndWE3d284NjhZSFlYUENUWFBYUFU5YWlmRmtCa2tGT3hRajFRUGpzSFY0OXNfVXQ1bWltX1pqRmgtTW5CbTAwN1dWNjRHa3hZS2cxeUVGNUlKUUpiNDd3MFdPR2tTd0NGSDlOajJ1NUgybnVwZUVOUERjSnJGdDUxV0FjWWNwbE45UEh2WVNLRFBkbW5WYUxRVG5Vb3VjUUJVNkNBYWQxYU5mc1V0MVZxemNWc3lNeU5qdThmbTI3Ylhvdm8?oc=5",
-          "published": "2026-12-09T03:58:00+00:00"
         }
       ]
     },
@@ -2086,13 +2070,8 @@
     {
       "domain": "chattogramnews.com",
       "status": "seen_in_rss",
-      "article_count": 262,
+      "article_count": 264,
       "sample_articles": [
-        {
-          "title": "সশস্ত্র বাহিনীকে সময়োপযোগী, দক্ষ ও প্রযুক্তি সমৃদ্ধ করতে সরকার বদ্ধপরিকর: প্রধানমন্ত্রী - চট্টগ্রাম নিউজ",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qd3RVamUxclRCZS1aelBjMlRvV21HUUJ3VGp5Z3BxdS1zUFE0TDhwcFJTWDA2U3IzYXlqZ2pfTVVKdFBOcUN5VXZGbWQ4U1hqWEJ0OA?oc=5",
-          "published": "2026-12-13T11:40:54+00:00"
-        },
         {
           "title": "মহেশখালীতে যথাযোগ্য মর্যাদায় মহান বিজয় দিবস উদযাপন - Chattogram News",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbF9MM2RBczlNNUFMT3lfWkVXVnkwYzR0YndISEgyRmZpQ040MEV6cXVPaEYtMUt2aE82Z3V3eFhONnR3T1EzV05TX2JGMFprVDBCQw?oc=5",
@@ -2102,6 +2081,11 @@
           "title": "ভবিষ্যতে চট্টগ্রাম আর দ্বিতীয় প্রধান নগরী থাকবে না, প্রধান নগরী হবে: অর্থমন্ত্রী - Chattogram News",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZVA1TjRNcTlrSlpQR0Q4aWRJOURVUFNWLTRZZ3oyZ0l6Y1BXSEhueEhtOUpMY1JrWEpWZU52cUZ5M2RpeWFyMUQwbDVBTkVUaVMtaA?oc=5",
           "published": "2026-12-12T17:26:17+00:00"
+        },
+        {
+          "title": "আগামীকাল বগুড়া ও গাইবান্ধা সফর করবেন প্রধানমন্ত্রী - চট্টগ্রাম নিউজ",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yZ1lwSzdhOEZqa0ltaXRtQTJCdDJJTFNELUdfMUhIWkk0UkJUSExUdE4xZVB4eDJXV2NVbXY5V1poNC0za2dlc2pmM2hxTkoyMUt4dw?oc=5",
+          "published": "2026-12-04T17:06:57+00:00"
         }
       ]
     },
@@ -2114,7 +2098,7 @@
     {
       "domain": "karatoa.com.bd",
       "status": "seen_in_rss",
-      "article_count": 260,
+      "article_count": 263,
       "sample_articles": [
         {
           "title": "বাংলাদেশে কোনো পরাজিত ও মাফিয়া শক্তির ঠাঁই হবে না: সালাহউদ্দিন আহমদ - karatoa.com.bd",
@@ -2122,14 +2106,14 @@
           "published": "2026-12-17T10:34:00+00:00"
         },
         {
-          "title": "বগুড়ায় মহান বিজয় দিবস পালিত - karatoa.com.bd",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00UEVQbU1FSHdmQWVpbUNYOWZ5azg1ZWJELVFDYWJkd256RHQySXdqYTRxZEtVU0g5SGJ1S0dFeXJ4MkgwM1k2UmVLaEhJUQ?oc=5",
-          "published": "2026-12-16T14:48:19+00:00"
+          "title": "বগুড়ায় নানা আয়োজনে পালিত হলো বিজয় দিবস - karatoa.com.bd",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uZm45ekcxQmRwQjJFc2RTTXFaODJDMnNSSnlKMzVTWkpNRTBacXgtUkcwbm9hZktvSE9nb3lnMmlzNHBzYVZvNlhmTTdidw?oc=5",
+          "published": "2026-12-16T14:44:00+00:00"
         },
         {
-          "title": "বঙ্গভবনে বিজয় দিবসের অনুষ্ঠানে প্রধানমন্ত্রী - karatoa.com.bd",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54cnBwS2FWa3VvMXhRa1EtXzBVdnZqRFZQV3JNY3EzMnVLWkxZOUdGWHgyenpKREhBWVVzNUhoTWtDZFIwU3RVSzNSM3FKdw?oc=5",
-          "published": "2026-12-16T10:56:00+00:00"
+          "title": "বগুড়ায় মহান বিজয় দিবস পালিত - karatoa.com.bd",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00UEVQbU1FSHdmQWVpbUNYOWZ5azg1ZWJELVFDYWJkd256RHQySXdqYTRxZEtVU0g5SGJ1S0dFeXJ4MkgwM1k2UmVLaEhJUQ?oc=5",
+          "published": "2026-12-16T14:30:00+00:00"
         }
       ]
     },
@@ -2148,7 +2132,7 @@
     {
       "domain": "ajkerjamalpur.com",
       "status": "seen_in_rss",
-      "article_count": 136,
+      "article_count": 133,
       "sample_articles": [
         {
           "title": "বকশীগঞ্জে ডেকোরেটর মালিক সমিতির আলোচনা সভা অনুষ্ঠিত - ajkerjamalpur.com",
@@ -2192,7 +2176,7 @@
     {
       "domain": "surmatimes.com",
       "status": "seen_in_rss",
-      "article_count": 82,
+      "article_count": 81,
       "sample_articles": [
         {
           "title": "শহীদ বুদ্ধিজীবীদের প্রতি মহিলা কলেজ অ্যালামনাইয়ের শ্রদ্ধা - Surma Times",
@@ -2264,7 +2248,7 @@
     {
       "domain": "bograsangbad.com",
       "status": "seen_in_rss",
-      "article_count": 62,
+      "article_count": 63,
       "sample_articles": [
         {
           "title": "Print | কাহালু পৌর জামায়াতের আমির নির্বাচিত সাইফুল ইসলাম, সেক্রেটারি সাকিবুল হাসান - Bogra Sangbad",
@@ -2332,17 +2316,17 @@
     {
       "domain": "amarnoakhali.com",
       "status": "seen_in_rss",
-      "article_count": 13,
+      "article_count": 14,
       "sample_articles": [
         {
-          "title": "যশোরে রান্নাঘরের আগুনে গোয়ালঘর পুড়ে ছাই, ক্ষতি ৫০ হাজার টাকা - amarnoakhali.com",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YklsdmFJMThNMlFjSEhWdU1FZHhUSzcyMlVnNmJWclBTamgyQUwzWnJHSnV0eEs5Y1ZlRTk3eFBZNDI0Ym54YmR6OWpOMW1uTWs2VWhDbWlLVm8?oc=5",
-          "published": "2026-12-07T16:27:44+00:00"
+          "title": "একযোগে নিম্ন আদালতের ১১৬ বিচারককে বদলি - amarnoakhali.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XdW41dkswNkpITnNHSl9rNkVqNWducEMwamVkYTM4amxVQTY3SzRRSTZPMFc3c3didldrSTJQMmItNkZtVzdJRDI1Q2RsQXB0SVBqSkQ5b0o3WEU?oc=5",
+          "published": "2026-12-10T15:45:36+00:00"
         },
         {
-          "title": "বর্ণাঢ্য আয়োজনে যশোর মুক্ত দিবস পালিত - amarnoakhali.com",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTlpib1lVdmo5eEgyM0pXdFVCVGhrZVVYdjZ1NnNwanFSX2l2SG1lUDRBeGZXR0laT1NEd2V6WS11YlFlT1c1WGZZUXZmb0xyUzg5cm84SXR1SFk?oc=5",
-          "published": "2026-12-06T16:43:40+00:00"
+          "title": "ঠাকুরগাঁওয়ে আন্তর্জাতিক দুর্নীতিবিরোধী দিবস উপলক্ষে আলোচনা সভা - amarnoakhali.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xem9obHlXcndLNmEtWnFyX0FYM0ZXazZQX3VBeDIyWDNGNV8tUXlrM1lIVkd6aXVaYV9KMjF4V0ZINVdKY2J3eUtBcXJfLW5NT2Y1c1hfS3UxWmc?oc=5",
+          "published": "2026-12-09T13:32:11+00:00"
         },
         {
           "title": "প্রথম বিদেশ সফরে জর্ডান যাচ্ছেন রাষ্ট্রপতি - amarnoakhali.com",
@@ -2354,7 +2338,7 @@
     {
       "domain": "chakarianews.com",
       "status": "seen_in_rss",
-      "article_count": 34,
+      "article_count": 33,
       "sample_articles": [
         {
           "title": "চকরিয়ায় গুলিবিদ্ধ হয়ে নিহত বিএনপি নেতার মেয়ের বিয়েতে উপহার প্রধানমন্ত্রীর - Chakarianews",
@@ -2463,6 +2447,11 @@
       "article_count": 99,
       "sample_articles": [
         {
+          "title": "বাংলাদেশি টাকায় বিভিন্ন দেশের আজকের টাকার রেট ২০ ডিসেম্বর ২০২৬ - প্রবাসীর দিগন্ত",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOGRvZkpiU195UHRnOXBIb0dzNGJIbWRFemwtMHpZZkpKTFYwbVNQcXM5Y0RXTnhpWEJrRy1zRDUwZUNlSDlrekdmU3RsMDNCTkp2ZTQtS2kycnd6b0wzeGx6Xy1IemUyN3N5MnBac01RVmZmbEhnOGpVcExLbVU0MmV3SHk0U0NsYW9RbkVTa1l6c1NoV2NGNFJkbTJiSEI3NWdfMWRNSjljNGdHb3gwbEJGS2RwZFJWQzZyaWM5S0Ixdzk1SzdXSVcxcDE3UE5hV0ZHUHNJNVZHbDdOV3VLaWZzNW1RTXI1YV9qdDhLdl91dG1CNEZDOWpmWW1vN29Z0gH_AUFVX3lxTE5zZmxhckJ2ZGNRMld4MXcyeTd5b2FXRi04M1pueTN1UlZGNXJFQUU2VkNYel9EcXExSDZ3cUE1dllvbUNBck1HZGJTVkVfd2pSZVZoODFqZzZfUE5sTGw4dVVWUXdIdHJvYUtENm9NbGJCNE93eHR1ejZSMWRCWjdENlY5T3NmQlY4eWRXbVBTMm12TmJGRHNabWhVVGoxWmliZUs3SWk0QnVUcjR3eU1tS1dWNHdFSFIzNTNzNGs4Q2JVV3RheXdOR0RWbjkyTHQxUDB4OHY0RVdZTnVGWTNiWEF6R1N6M0lwRnQ4V2JvcTRxQkc2MTY5WHhKZThUbw?oc=5",
+          "published": "2026-12-20T01:57:33+00:00"
+        },
+        {
           "title": "বাংলাদেশি টাকায় বিভিন্ন দেশের আজকের টাকার রেট ১৫ ডিসেম্বর ২০২৬ - প্রবাসীর দিগন্ত",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSHM0UFotOUFwMmV6RGRyZ1NmVXhhNGFfSEx5N3BHOE9YdVFOaXh3WXZNUU5UcVYzaHB3SGFhMjJQenlYb0NTSDBWSFFHSW5TZmkzYkpaSnBlSFhxR1lXOTJGNXp1V0ZOS3ZzblVGY0ZVaFpvZ1d6a2RYODQ1dllWQ19xMExUQWZSLW5Vb2lsazFMZUQ1djA4Zy1WRHhDdld0cl9NTkZoenU1eE50bTlXYmh0a053NmJaLW5NbWo3cTNJQmdFVzFvSkFEWjgxLWlJbG96emVtSHA2cWNLNkhXbU1jdW5haTc0R25wZ1JqaUstUmhSbDFTZlBwQ2ZsMHlo0gH_AUFVX3lxTFA1Vkprc21lZ3lmcW93UmtEb2FDb1VkVEQ2TlpRLTVoYmJPTEd4bHBBbTVRaXpwWmZEUldSTDc4cmZEVnhZM3lQNDREMUNYaElIN2ZldE1TTEoxYkRBYXQxSlQyQjRxM2dwN3JXYlJjemZkUFNNLVV1WXQtbEgzRFdKWlNEWnRJdW5EZ3laVUVDNlAxdGhoZXhtcFFtUnlLSVZHN1N3T0pNMnlNa2YyNG1ibGowUHNHamVmeFdBQmRBRktlSXN4UkJoOG9zMWxtTlZjenpDeFUxSDhjTXlUUXZhRmlNejVhYzJJbk1TandiSzhKLThZSlZBZHV2RER1OA?oc=5",
           "published": "2026-12-15T01:56:13+00:00"
@@ -2471,11 +2460,6 @@
           "title": "ইবিতে অ্যারাবিক অ্যালামনাইয়ের ২য় রিইউনিয়ন শুরু আগামীকাল - প্রবাসীর দিগন্ত",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSRTZFWkFFWFpLQmVPZDRkTVMyTkMxQ3dkMXV0WUR3Q3pqMXE3RS1yQzdxSng1M0lxSmR2RGVWa2RiNlFmdjBLMkVRdXd5S05vdUZMT3JaVTBrMDJ3REdKX0piQmpzQWNtaTZlbHVwZ3FfV2VUc3F30gF2QVVfeXFMTU9mZW9Xc2FGekE2WThFNEZoRkRfdFpqMzdmeWttWWEyVFRKS0w4emc0ejdUNVkxWnFZRV9TTmktWDl4X09BemdhQXMzOGo4ZS1NYUgtZ3hFellwUlM4SE5TODFhS1BUa0NfdG5ibTlRLWNMTkZYUQ?oc=5",
           "published": "2026-12-17T10:39:59+00:00"
-        },
-        {
-          "title": "আজকের সোনার দাম ১৬ ডিসেম্বর ২০২৬ - প্রবাসীর দিগন্ত",
-          "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOS1JlZFJFbVlJMFpXaFZNVlF4RXdYc0hUaVJhMFFlSl9VVnI2VTRtcUYzUWF3NWRlZ2RLa0JIQ1lRU0xzR040NFRTOWdpMkJaOFZFaUZjT2xaRWFJdnNheUxwczRyMXhMV082UW1QQ1JPaGZIMm9ldWtqODc1NmtUVUpNeFhpWkVucU5odDY2cGVMb3FpV2hiU2d6eUVwU1NRR3kwU2RWa2dFdWVubElSam1QZnA5NUl2dnZtNVhZNTQ2a0NsYUk1LXJnQzIwQlV1VGY1X1o5SGozemZvQzRfZ05fek9kWHF4OUFFZTBCZE5BWkU0N3M2N1NCVnBidE1yQm1tNUVWNGVZVjBMcnNGMElqUFA4S1RxMEQtNlNRajByQ0VPZjBLdHpuTjNkaE01QTJTb1ZJdWcwZ3FEaXVIZzR6QXhxMHozWENYUnZ6MVpTY2FrNm5nUHFBOE5FVXk3cEVfZkxFWng3YWxFdUl3SFdOLUI1UkdEblB0aURfYlhuQjVmM2p3WTZMWnI1WHJwMUtwVjdfWFVqQdIBmANBVV95cUxNRS1wSER1QVcyeDd5eFRVRUdEMTlXSC1LblctZEY5V1dwT3lfUVBTSW0wck4zbWZ6QWtIMWN1Z1ZVVFgzckJISjF1QlNFN0RCVWxjYVZ2T2tYeUdFTUpybTVYQTF5NEYtczdtQnVBWTNESDFHQ3JvSEh2alZlRE1MZXBwdmdwbHBzNkFTczVLdjltNmZ6U0dGdlliT2dZS3M0UUt4TDBReXpCTkhqNU10M2pBSFRQZnJXcWhnQ0VMRm9GbXNxeFFmUXE2RkN6LUttWWdncXB0dXJlSGFoLXV1QnlTODEzYmlBcWJ2S2JHdVZDX29kLTNzYUVkU3QtaTdYcXo4NkxycU4zVzNEbnhDTUFCUXpJanZLdmJhWV9VNUZLNWZ3X3FPZUFrYVNjb093bldjYXFnUzFLUHp2THhkVk1WbElVWGk1OXVhYVVxV3NBdWhtc0RGZklnOFBXMUgzZE5yOUQyTjBvN1NhZk15RVRnakRDOHdGSnRjR2NWSkpXaGJMejVpMzJHdWFiTjdGVWRVSnN1NDQ?oc=5",
-          "published": "2026-12-16T06:41:58+00:00"
         }
       ]
     },
@@ -2488,7 +2472,7 @@
     {
       "domain": "dhakaprokash24.com",
       "status": "seen_in_rss",
-      "article_count": 98,
+      "article_count": 97,
       "sample_articles": [
         {
           "title": "বিরোধী দলের এমপি মানে মেম্বারের মতো: আমির হামজা - Dhaka Prokash",
@@ -2510,12 +2494,12 @@
     {
       "domain": "ourislam24.com",
       "status": "seen_in_rss",
-      "article_count": 92,
+      "article_count": 89,
       "sample_articles": [
         {
           "title": "বাংলা নিউজ পোর্টাল - Ourislam24.com",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mRXB5OWxxaDJsekQ2WVJqUmFIckZQRU4xWXlPbjBZYWVNc0FqemJTU05zZlFaWm9aLWt6OWRVRExZR1dHOFpFdlpKUlo4TVd4Rk1lRnRn?oc=5",
-          "published": "2026-12-19T11:34:17+00:00"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwUnZaOXFHMVNZRXQ1TlhCb2Qtd19zZXhJY3o0bVFMbkZXekxuMWFEbGZWYUw3Y0U0djdVM0J6M09PcnllcWVobmpSX1hVZlhUYW4xOUxR?oc=5",
+          "published": "2026-12-20T03:38:14+00:00"
         },
         {
           "title": "নিজস্ব বুদ্ধিবৃত্তিক জগৎ নির্মাণ করতে হবে: মুসা আল হাফিজ - Ourislam24.com",
@@ -2523,16 +2507,16 @@
           "published": "2026-12-19T00:03:00+00:00"
         },
         {
-          "title": "‘সামরিক বাহিনীকে মুক্তিযুদ্ধের ইতিহাস ও চেতনার প্রতি দায়বদ্ধ থাকতে হবে’ - Ourislam24.com",
-          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQQkNhMjkwaDI2NTFpYXJ6OTF4WjFGWjJSdjlzLTBxTnMzdmhiaFlCVEtFSW9tb1NVMVJ4Rks0d1d6WkFoSGhPUWdqUkdKdG10WnZFUTQ2eVJscFhPVVpSaFVFWjFFM1hGYXJKcmpBbE50WFpva2FmbndfbFZSdjJSRTNsbXdjV2pZckt0eWFsanVqX3JOY2lNUURtOG5FamJFZjd2SHdiMEViRFlHbnRxa2tQZEQxTld4N2FGZmRuSjVXNXdvcFc0N3lCWk1GYjhZeWhOc3EtRkwydUg5SFJHR0JTMkRTM1ZMYkZDeGUzZnY1OE1pcFdYbHlsZUlQQlV1YUVnN1YwZFZYZGZFRUtIMWxHMkNBZUVhUTczMmU1XzA0WkxPWWZkN2hNdzJobmlNWHdfUWFEMXpmenBBa1NkREdnNmpLdXhUZWFOUjgxVWVqcEVvUlhseVQxUUNpYTRaZzdHOTk0M0ozQQ?oc=5",
-          "published": "2026-12-18T21:37:00+00:00"
+          "title": "সাক্ষাতের পর বাবুনগরীর জন্য ফলমূল পাঠালেন প্রধানমন্ত্রী - Ourislam24.com",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FRDNuSklXd2gzWVdIZGlqNmdnZDNBS09vMVIxQ1RPdERYeVBTWHgycGVCMnZ0azNCVVdITkh5Qk1TWkFEc0FGZUNtNUIxaDM4Ny1ZcnAtbU9wT2FpQ2c?oc=5",
+          "published": "2026-12-20T03:14:00+00:00"
         }
       ]
     },
     {
       "domain": "sonalinews.com",
       "status": "seen_in_rss",
-      "article_count": 111,
+      "article_count": 112,
       "sample_articles": [
         {
           "title": "‘বিরোধী দলের এমপিদের ভূমিকা ওয়ার্ড মেম্বারের মতো’ - Sonalinews.com",
@@ -2540,14 +2524,14 @@
           "published": "2026-12-17T14:16:00+00:00"
         },
         {
-          "title": "পদ্মা ব্যাংকের পরিচালনা পর্ষদ বিলুপ্ত ঘোষণা, প্রশাসক নিয়োগ - Sonalinews.com",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfTnlwOWxGM0xwWkhzSEY1Z3VwNjNPNG5DT0duWjUxWkxpTXJiOFVWaTI4c0kxR3NKWVY3dDlmdjJxREdOWTY0X2w4Uks1aHFzRE1XM29HTlVkdw?oc=5",
-          "published": "2026-12-19T02:10:00+00:00"
+          "title": "বাংলাদেশকে তাঁবেদার রাষ্ট্র হতে দেওয়া হবে না: প্রধানমন্ত্রী - Sonali News",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xelZiZUU3UllaeFpDS0h4NnBDS0V1a3VidkJFVzhYODFoSWdZWUtFRExHRUlrb09tcmN6N1VPVk1jbE8tdWtvSXRscGl6UlRzUncwUUNGMEV6Y0k?oc=5",
+          "published": "2026-11-21T08:00:00+00:00"
         },
         {
-          "title": "পুনঃঅর্থায়ন ঋণে বড় পরিবর্তন আনল কেন্দ্রীয় ব্যাংক - Sonalinews.com",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43UnRUTzFZWFZ0eTBhSTE1VUN5UmdJWVRGd0RjN1pLWlc1ZkRsZ3g5WGl3TW1YWU15SDJrbGtPSFFoRWVMeXF4MUdMejhwWGQzSWF1RWktR3pKQQ?oc=5",
-          "published": "2026-12-14T04:42:00+00:00"
+          "title": "সরকারি চাকরিজীবীদের সন্তানদের শিক্ষা ভাতা বাড়ছে - Sonalinews.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BVGlGRnpIZS1OejljY00yZ1EzRUlDRDZySlc5NmlrQnhveG4wanNSN3pBSkgycUtnZmxWZXlFZ1RNLWpRaFBxYU0wN0VaS3VHcnQ5QkZuN3RLSEU?oc=5",
+          "published": "2026-11-24T08:00:00+00:00"
         }
       ]
     },
@@ -2604,8 +2588,13 @@
     {
       "domain": "businesshour24.com",
       "status": "seen_in_rss",
-      "article_count": 79,
+      "article_count": 80,
       "sample_articles": [
+        {
+          "title": "যুক্তরাষ্ট্রের নতুন কোচ হচ্ছেন মার্তিনেজ - Businesshour24.com",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOOTVyaDNjUFhpRHgzUGFnYWVYMUdPb1JrX3h0NXBnMTNVcUZGcWV5YklZSVlwN2xmUU1iV3BFdEI1OUtnQm50Rk5qSHoyVFF3Vzh4ZVc5dU9YYVpYSW5XWWFudHpiQUthWEpaUGhIZ3I4UlhYQ1czUmxVb0hkNDRaTWczX2FSbnVGX0t4ZlhtUURwb25mbXV6TjdJclB4Wl9rcl93endZdmJmakVRYUZveFJJbVZlWmpBQWM5LUpTX0cya2NkRjlta2hua2Y0QnhXblNQeVlpYlI3UzVlWkdjb3BiMDhNaGpidGRRd29Ub2xNQ0JON0tPdEw3Yjl4RnN0bTBqM3BJcC1VSDJXOFItTUVaMWhPbUZCMUdVOUdvYUJPVjZUVnFuNXE1SEVaYU5UWDd1Mm9OZ2ZOY0xLa2ljZnVLeGkxVFU?oc=5",
+          "published": "2026-12-19T18:00:05+00:00"
+        },
         {
           "title": "ডিএসইর প্রধান সূচক বেড়েছে, কমেছে বাজার মূলধন - Businesshour24.com",
           "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQ1RUZ1NSUkQ0RFVWcWJqd2pXN0Rjb0pPNlpfbHdBZkpZbXdyMVdxRy1aUVVCUk5STFJVS1hzbFFrMUtvWmp1b0tCWHlZUkhwakxkd1VTaFU3alk0QWpZempid3dEQjNUb1pnOGg2NXBYbTh0ZFVaWGRtV25YSzJFeU1ZSllnODF3bjVRTDMyMGl3SU42ZHFmN1FiVXlrVzl4R1FfNjdwLWpNX3d0N0hSU2lyQWJuYkNiZEN0T01qckpmUmU2dHJ2ZmxWX1FITEN5UEg4czktYkR0ckJPSDJjeHkxelR3SFd4Y0RibndXR2VHY3QxSEljbHVkSGxlSzBXa25sN3VuNXdRdXBMclQ1ZzdkaW9NeFZqR2pmXzZrRmhvUjA0cE05YkNXVDZ0MnhvNUNHNXdWTnBGVnFyS2E0dTJ4UDRQYXJM?oc=5",
@@ -2615,18 +2604,13 @@
           "title": "সূচকের মিশ্রাবস্থায় চলছে লেনদেন - Businesshour24.com",
           "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORTJ3bnVFSXk4bUg5U2Rhb01BWlVfN25vYmFrR1FvZTRfbTRnX2RTSG5sUmxSeEJwMHhUTG11bm9zWjNCZlVSX2ZrSHFTR21qemVNdHpDbjRWbVZGN204RldvRDZ4Z3RlY3lvb3Z5Zk5hM0tqVUZRdjBDVTk5ekJRV2twZWoxbXNROTVhVWRoV3d6MFRsTFB1MXFDUEVFV2ZtVHdjcHVnNkJpU2dOSG9tQVl0WFQ0TFVoSVRmVXRBU2hxOFp6TnFmeUx5QVN6NUt6NHFhd1cxLTBSWDNONzBGLXM5UVlBTDRpcmY3c2o2OTFoVzJubU5wUDgyQzBGcWJQSl9WRlpTMU1KTWE4a0hpMXFoNFc5b2JVVUNCeTljeEZ0UzJMYWdveFdCeHBQdUptWV9wY0VLdTNqRFYwb3Ata0l2ckJsU3FsYXc?oc=5",
           "published": "2026-12-17T03:00:05+00:00"
-        },
-        {
-          "title": "জাতীয় Archives ~ Page 27 of 27 - Businesshour24.com",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UMEx5bnlfVmFEa2hvSGpGUVItUTZQS2s2V3hxYkVZY0ZvUjlPZ1cySTg4MW5pVzR6TkRrMjNnWDdYU0JpTlU3Qm4zT2VMTk1lR0kzS1JVU2xUbE9KQ0NSMUVpZw?oc=5",
-          "published": "2026-12-18T10:46:31+00:00"
         }
       ]
     },
     {
       "domain": "sharebazarnews.com",
       "status": "seen_in_rss",
-      "article_count": 96,
+      "article_count": 97,
       "sample_articles": [
         {
           "title": "দরবৃদ্ধিতে জ্বালানি-বিমার আধিপত্য, চাঙা শেয়ারবাজার - শেয়ারবাজারনিউজ.কম",
@@ -2634,14 +2618,14 @@
           "published": "2026-12-15T11:16:00+00:00"
         },
         {
-          "title": "মাদারীপুরে আ’লীগ কর্মীদের সঙ্গে বিজিবি ও পুলিশের ধাওয়া-পাল্টা ধাওয়া - শেয়ারবাজারনিউজ.কম",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTW1zUzd2akEyZDR0VHhWRXZPdm9WalZtRXh6MEpkU0ZMSW4zeWU2RGtoNFM0ckZWVk00NGN6LW9XeEtKZnpPRkJRNXNmb2Rfalp6NnJPUk1la3lKM1k0TUREZm1uQjF5RjVzUVlkWUVBZDZtZEUzVG9fNDZkb0dPYkFGRG1iRVNYSmdLeVJHRnd3ZkR4TDZrVjR2alJXcDd3aGxz?oc=5",
-          "published": "2026-12-19T05:39:00+00:00"
+          "title": "বিভিন্ন জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন - শেয়ারবাজারনিউজ.কম",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMXpablZrdmhvZEpUb3RKR01DSnU1STlmT2dadHRYdnNET1JsaXRQRkVmckFlZXR2clp6clJCUzNvSDd5SzNLRTNDai1FbUtXeFUzYWlyRko0UW9xMzNUdWdqdmZxaThLX2JWVFpzWG9mOVFOWTJld1ZDSQ?oc=5",
+          "published": "2026-12-20T04:32:00+00:00"
         },
         {
-          "title": "বিচার বিভাগের স্বাধীনতা নিছক অঙ্গীকারের মধ্যে সীমাবদ্ধ থাকার বিষয় নয় : প্রধানমন্ত্রী - শেয়ারবাজারনিউজ.কম",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDBCdUJONzBZdWRsdXJWY2ktTkpWRFJPZVM1czBUUU5JZjAzb1JsQmJzcTRseE1BUnhmbktTQ2JEUFlhZUlfLXRFMkNyLUp2dFptNTEyQTlEOTFfOXFXa0Zxdk9LaWxVRzlZT0dmRmFJV2FvdmhuVTB1TlhwMG5Cakc3SEJsTkZEay1YMXB6VmllaWszZXhSakhEOE1XSjJYYWc5bVhLSGxmbTNFSHA1a2hlcmxnQnA5SHhzVw?oc=5",
-          "published": "2026-12-19T07:28:00+00:00"
+          "title": "আজ থেকে সুনামগঞ্জে অনির্দিষ্টকালের পরিবহণ ধর্মঘট শুরু - শেয়ারবাজারনিউজ.কম",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemVyRFRUcGZHQ1kyS3U5clNnbGpNTkZSRWdYYWdtN256MXRTd25mWTU4V21fdkd6VGR0VXZKZGh3MnAwd3BGRDZkMHdlZ0Myanc4UTRTTUk0VGZUYUVaRVFQeXUtV2VGR1dtLWJqYXlFRnpuTFF6SkNYdjh3bHhPNU1RVjY1TkN5OU45Q1ZGVQ?oc=5",
+          "published": "2026-12-20T03:48:00+00:00"
         }
       ]
     },
@@ -2670,7 +2654,7 @@
     {
       "domain": "dailysharebazar.com",
       "status": "seen_in_rss",
-      "article_count": 94,
+      "article_count": 93,
       "sample_articles": [
         {
           "title": "স্ট্যান্ডার্ড ইসলামী ব্যাংকের রিস্ক ম্যানেজমেন্ট কমিটির ৪৬তম সভা অনুষ্ঠিত - Daily Sharebazar",
@@ -2714,7 +2698,7 @@
     {
       "domain": "sharemarketbd.com",
       "status": "seen_in_rss",
-      "article_count": 71,
+      "article_count": 66,
       "sample_articles": [
         {
           "title": "পুঁজিবাজারে সূচকের পতনে কমেছে লেনদেন - sharemarketbd.com",
@@ -2800,12 +2784,12 @@
     {
       "domain": "shomoyeralo.com",
       "status": "seen_in_rss",
-      "article_count": 228,
+      "article_count": 231,
       "sample_articles": [
         {
-          "title": "হেফাজত আমিরকে দেখতে হাসপাতালে এনসিপির প্রতিনিধি দল - Shomoyer Alo",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93RXlPSmV4cURnb0ktT1lCZzg4Q3ctYUNwZmdUcG02MjhteDhCc29HRVg1UXlMSndaak91dXN1ZWQ0NFE1NFE0NUg4X0s5d1k0?oc=5",
-          "published": "2026-12-19T16:14:10+00:00"
+          "title": "ক্ষমতা হারিয়ে রাজপথে নেতানিয়াহু, বিক্ষোভে উত্তাল তেল আবিব - Shomoyer Alo",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yZ01nSDdPNzNYLWUtblBabzRjNkFCcF9fYTJUaUFXME55eTdLZjllaHdJNnpSOVloSUhiZS1TdkNJRzl4ay0xVlNwMDRBTkVV?oc=5",
+          "published": "2026-12-20T03:05:41+00:00"
         },
         {
           "title": "রাষ্ট্রপতি নির্বাচনে দলের বাইরে ভোট দিলে বাতিল হবে এমপি পদ (ভিডিও) - Shomoyer Alo",
@@ -2822,7 +2806,7 @@
     {
       "domain": "dainikbangla.com.bd",
       "status": "seen_in_rss",
-      "article_count": 92,
+      "article_count": 93,
       "sample_articles": [
         {
           "title": "সূচক ও লেনদেনের উত্থানে ঊর্ধ্বমুখী শেয়ারবাজার - Dainikbangla",
@@ -2835,16 +2819,16 @@
           "published": "2026-12-18T11:24:54+00:00"
         },
         {
-          "title": "স্বাস্থ্য - Dainikbangla",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iOWRid0d3YWNjeXNxWk5yYTRLemdjSlNDYzVuMWF3QXJ6WnNGNHRmaEFXX2RxQmo0RG9iMXQ1SUV4NmtsVHNDRHVrZDBaT2s?oc=5",
-          "published": "2026-12-12T08:00:00+00:00"
+          "title": "Dainikbangla - - Dainikbangla",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qRFhDd3NoWjB5bUZPb2h1MHlmRWI3WWNrdW1nN1NrcTBSblI1TGEzeEx4U2N6NF9XTzBQVDZydTNMaWtnQm1nbllBdjFPWVl4VjZub0NYMW4?oc=5",
+          "published": "2026-12-19T16:40:57+00:00"
         }
       ]
     },
     {
       "domain": "khaborerkagoj.com",
       "status": "seen_in_rss",
-      "article_count": 102,
+      "article_count": 101,
       "sample_articles": [
         {
           "title": "ঈশ্বরগঞ্জে নিষিদ্ধ আ.লীগের মিছিল, পুলিশের গাড়িতে আগুন - Khaborer Kagoj-খবরের কাগজ",
@@ -2854,7 +2838,7 @@
         {
           "title": "২০২৭ বিশ্বকাপের পর ওয়ানডেকে বিদায় বলতে পারেন তাসকিন - Khaborer Kagoj-খবরের কাগজ",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vQXNzWlRJbGhsUXUxSGxFdC1XejFzQUNfcWdaa050NTQ5WjZ2UVRMcElLWXgzQWhwUDRHQ25fQmYtWWtsczBMWEQ1NUl0LUpR?oc=5",
-          "published": "2026-12-19T15:59:31+00:00"
+          "published": "2026-12-20T03:57:52+00:00"
         },
         {
           "title": "যুবলীগ নেত্রী চৈতী গ্রেপ্তার - Khaborer Kagoj-খবরের কাগজ",
@@ -2890,7 +2874,7 @@
     {
       "domain": "janobani.com",
       "status": "seen_in_rss",
-      "article_count": 90,
+      "article_count": 92,
       "sample_articles": [
         {
           "title": "লকডাউন | সর্বশেষ বাংলা খবর | Latest Bangla News - Janobani",
@@ -2912,7 +2896,7 @@
     {
       "domain": "dailysavvataralo.com",
       "status": "seen_in_rss",
-      "article_count": 89,
+      "article_count": 93,
       "sample_articles": [
         {
           "title": "সন্তান মাকে দেখেই শেখে: আদর্শ মানুষ গড়ায় মায়ের ৬ করণীয় - দৈনিক সভ্যতার আলো",
@@ -2937,11 +2921,6 @@
       "article_count": 98,
       "sample_articles": [
         {
-          "title": "‘১৬ ডিসেম্বরের মধ্যে বাংলাদেশ নিয়ে নেব আমরা’: পশ্চিমবঙ্গের মন্ত্রী - dailyeaibangla.com",
-          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPak5TNUlXZmhZcURwbG1QSF94bVBzZ1pUMmNySFhYbUJoc21Ud2gxWUdKamY3VWRuR3VFMkhzZ1dnTER2ZTlUUkhjQ3FxaWczeXhac0ZSNVRCczFEcFp0WUhvOGFpLTd5WjVhWXZkNjQxWnZseVI0My1fRndQYnlUc1lzMXItU3NJcndQZThSekxVOXd1Rk1PZFNOR0drVjZ5bmtaZG9mSXc5bEpESXE4cE85RURhX3RrdzQxbkhOWFlqM3N0SjZoajNuOVhPMF9wd1gwZnpWUy1qNTRRREtLeW5GaS1aYWtNR3h1N2NxOW82ZlhGZWRodjJkZHBHOFpJRHVsOTVqdFlla3h2TVlra2NQS01YajNzMTNsbTdXczF6ZldPaUN6eEZURVFlWjdQREFzMlJSWnVWVmkzSXRpek1TLXU2VGd4RHhaTkU3alJwdU9lamhNN19EUGNrbGMwNHFydWpULW5MZlVJcFZOWGV0aDUtVktUemJwd2VxdkVRNTQ3NzUxUzVFMTd2bGx6aGRLRFpJR3ctY3JqVkJTQUJaUHhycV9iTXZ5ZVo3aEpRMjRTS2dzcFE5Yw?oc=5",
-          "published": "2026-11-25T12:51:12+00:00"
-        },
-        {
           "title": "ভারতীয় আধিপত্যবাদের প্রতিবাদে নাটোরে মানববন্ধন, পণ্য বর্জনের আহ্বান - dailyeaibangla.com",
           "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNQk81cEpkZTdka0FPRFl4eV84XzBHOUNVa2NjaGdGSXhQWnJuWlp0TjdfSUprUmxCV1BQX2VZZVZjbm9FTDU5MWQ0LUlwYXcwRVRxdHJMcjIxMzV4Q09qcV9adGtpcnRLbVdHcFBra3RRYl9XRDlqZkxQUHktb245U1NxQjJCdExuWlZjeWwxUHNaNVF6OUNoemtCWGNTeGF6Q0x4ZDBDSmdCWDM1ZlJBM09DdTNFLVdpNnU0bVdfUWZnTkxzVVZDVnFlSzVOUW5IdTZoemJtWENyU3o1cl8wU0VnOXdaWk1IbURrYVZES1p2X1JyVDhKSFhVNnd2Rm96dFhzNlFJWGRWYkRvNkJTR01QTnoyMHZndk1EMGNpdDBGS0VDSHpucGw1Nm5tRXgtTFMwdHg3NkozNjEyQVMyYm10NVlRX0FoNGRBcWprMkxjRzBLaHo0dDZoNVNRX2pFUWJ5UFZENHVCc2JnQjI2Y3RicTJrcTAwRHBQT09tSmI4d2xzSEVlZFNzTkh5WWlYb1VGdXNSSkJpSmtESTd0dkpB?oc=5",
           "published": "2026-12-11T22:15:51+00:00"
@@ -2950,6 +2929,11 @@
           "title": "চার বছরে এক লাখ প্রাথমিক স্বাস্থ্যকর্মী নিয়োগ, ৮০ শতাংশই নারী: স্বাস্থ্য প্রতিমন্ত্রী - dailyeaibangla.com",
           "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOVnhtcjQ4Um1Wd0dsemhDSzlFdTNPeGlOeVlUdHJGXzFaODRRTXFnT0xUZVBGbzhEZFZ1bGwzdlptY2xTWUppTXZQTDJjSG9NNWV4QWlLbzRuYy1icDFCaGhiTEtFQmRHWVpFaWIzVllQNGFCanJBR3poSGRZWDllY2d0NzY4clB2cWtORncxZ2VBTjREVTh3RXBGd1JseUdaYzBvRkVfMzFFbThFSXhGRVdPNndHZE5xVjVwZkdoelhELTNNVHljSHQ2NWdXWnE0UEZTV0NUUEdscG1vWFpId2tnMWo4WHlvVmRxd0hfX3l1RkFGZ2IyTWRlTHJvVjYtbURZRHBOZ19EVGdKanhEUEtPZTkxMTZRb2lja0NmaE1FS2pnaklKbUpuNFJBTGU3b0NnaVlheHRJZjd3aDZJMkZCTmlSMGhUaHpYa1J3WXRaU3h6Ml95TnRtN2VGdVlCRmR4MFhPNUVMc29iSllUVS14czdLbUl4T1BpX3NWek8tcDhfd0haSzM5cGdXQQ?oc=5",
           "published": "2026-12-09T14:19:19+00:00"
+        },
+        {
+          "title": "নওগাঁয় নানা আয়োজনে জেলা প্রাথমিক শিক্ষা অফিসের বিজয় দিবস উদযাপন - dailyeaibangla.com",
+          "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQaFQtSkZQd3ljdXhkZ0N4ZkNNZFFzMVJ1MW9rV3B4NjdsZENudGc0NzF6bHhJNnpVU044am9UWF9kWjNmZEMtN0ZReHRzMGh2NWZEQVh1YXBfdjcxY2MtN3NQU3ZDdERldWwydHphODMyLVhCb2lTU250dE0tb3ZJVlFCaV9uYU8yYUJYSWQ4SDI3Q1VIZ1pLRUp3UUw3cDNWeDFvWTB1MHh5dUZKZ2JqdDVsckhTRDhMNFVIb0xrQ0ktdnNjMlhNS1o0bXh1ZkF2NzEzLV8xRXBzdjhSN05fdllUdVR6c24tRlpfamdYRDRiZHlEVVNiU3pHTTg0S2VXaGg4bm1paWY4dlZyU0pJSkRzSDJSdGpVRHNBYnh2anJGTVBpN1VqU2w0Vm9qVDl5dlhMbm9uMlVKVlB4dEFwWlUzZDd3bktadUJBM1BYVHhiT0xUVU1jZ1pVYXdId3k2Z3RtOU1weVFQenJOWmdRb1ZnMGRvZ3I1WVYtWHRzcGQ0cWN5V2V1X0VMeEN3emNKZkh5a1djZw?oc=5",
+          "published": "2026-12-16T22:22:11+00:00"
         }
       ]
     },
@@ -3020,7 +3004,7 @@
     {
       "domain": "chatganews.com",
       "status": "seen_in_rss",
-      "article_count": 104,
+      "article_count": 102,
       "sample_articles": [
         {
           "title": "ফটিকছড়িতে নিখোঁজের চারদিন পর ডোবায় মিলল দিনমজুরের মরদেহ - চাটগাঁ নিউজ",
@@ -3042,7 +3026,7 @@
     {
       "domain": "deshsangbad.com",
       "status": "seen_in_rss",
-      "article_count": 43,
+      "article_count": 45,
       "sample_articles": [
         {
           "title": "ভাঙ্গা থেকে পদ্মা সেতু পর্যন্ত এক্সপ্রেসওয়ে ড্রোন ভিউ (ভিডিও) | - deshsangbad.com",
@@ -3067,9 +3051,9 @@
       "article_count": 100,
       "sample_articles": [
         {
-          "title": "ময়মনসিংহে চলন্ত মাইক্রোবাসে গ্যাস সিলিন্ডার বিস্ফোরণ, নিহত ২ - Nan Tv",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQcUZrcTZ0V3A2dVhOLUxJMk9WWHdBU2hQcFdMNlRBOFlpelBGcDRlZ3Rvd3NQQ2RoVlQtQm5pMkRhM1MzMkhUVVZ5d0lBN2MtbjI4OFBqenhqT0U1YXJwM2laRExCY2luS1ZxVDJzWGdtVTZMbTBsbm43U05ucFhINlpnVTdabW9Pd2NKUDM4TUxfV3pjYV9valVKeUZ0WVdsRzY1TkYxNXRURWVTRExaXzlkeUlNQzdKcWxFMVlKMzRtV2ZpVEY4Z0dsS05YZmJQVzdlM2V1YlRzeGNkWkhhMkJfZ3Rod0wwdkUtZVhoNE9ic05tY0QxZHUyM1pRMGczM3ZaVEZSQ2RtVF9XRHVTdWNrOVlHREttNXZRd0VTNFhTLVFGN3JoOTlfb0p5N1c3V2dMbjhsY1BJdGZHZlk2ZWNVdXA1cEhqeGt1VE5n?oc=5",
-          "published": "2026-12-16T07:46:32+00:00"
+          "title": "মাদারীপুরে এখনো চলছে সংঘর্ষ, নিহত বেড়ে ২ - Nan Tv",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQSmFvVjhTbGRla3FGZE9kd0dlT09Ud2l6M2V2YllLNE9MXzVzZHctRHp5U0ctcGEwbW1xM0dUTlhFQ0llZjd4TDgwcnRCNVpOTXU2N0M2VC1qemRDZUN3MGdwTUxtRU10WHhIWFVrZlFCLVRJM3ZSR3FVcl9HUnhRTWJGbi1yMzR6aDZqQ3BzTmNYYkhyUTdUalAyUGNrSnFVSGFCaWVrbk80dVhmaGJ1YzZENWs4N3J3LWZpY05USHdsb0J4UUVTRXJ2eWMzMUo2YjlIclpBWlVNU2liNHdicU5LTkgzT3BDZlhmVWxxM1JMSG5tdXN6d19MOGxyeFoyOFpCd3R0SktjODMwWFluTjNmbU1Qb3hjdmRwb1pXeEhiMlUxUjVzWG5sS01qS0dPV2xVZHZIS0dfU1lMR0dUekd4cw?oc=5",
+          "published": "2026-12-19T09:00:58+00:00"
         },
         {
           "title": "গোপালগঞ্জে মৌসুমের সর্বনিম্ন তাপমাত্রা ৯.৬ ডিগ্রি সেলসিয়াস - Nan Tv",
@@ -3077,9 +3061,9 @@
           "published": "2026-12-19T06:11:56+00:00"
         },
         {
-          "title": "দেশের সব বন্দরে সতর্কতা জারি - Nan Tv",
-          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQektTZ2FaRU4zM0hCbm05b3ZHQ2VxX2dEWFRiOUZiZ2hGNl9FeldqVHFyQ25vU1NpdkZ6VkYyTUpPX2xucXhZaktaQVVQZnY2T0J2eExHNzZQVkdScFhkWXg1TndrZzlwZVNIRGVXdWVDUHlRaFU2LTBGdU51TzJrb0RlcFFYUmFmbEgwZzhIRDdQTUpqUEI1SkhHMmpKRC1xTmluMGxUcWZpSVlxbFp1TXM5NGlzeW9vNUp2YVU3Z2FXZ1dVeXJQbHgxTnVyU0duRk9yN1hHaW5HRVZVc0g1QUZ1RWI3aDA0b2h5eUZ5eE9RakM3ZUVJNy1iWFNMRGFFR01vSGtyaDM1V3FEdDZEREFRT1FjbTEtbXZmanRmaE1BUjBNeUZsdGQ3cjhZMzltMWRLOXFpWVdabHdrcW9lUXM2VUE?oc=5",
-          "published": "2026-12-07T08:54:30+00:00"
+          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন - Nan Tv",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPUEJQdjdJeEJfODh6MG10NTdteUhvOEt2LUduMl9Fa0RNSUJtNUl3bGNsNnpVZkpSd0c3RzBfdXN2THhVc3FhRFNkSER2NG9EWXNVUm42SS1QR2tRQ1JJZmM1b3J5VzcwVkVGTjY0UG9TczBXVUdkTk00VFJoX3l2ZmRzaVJDQ2pYcmRzNEgwTi1PNnJwSXZoUFVRT21FUV9OZWN2LU5IMzl0VlJBcTVQUkkxeHdxNjhqaUJhMGwxY2ZUMS0zOVJ5SHhUSGtsU1F6V0wzZ2txQVN5QWxoSFU0N3NkaUoxMjNSdjE1UDhLcGlROFhZdU1PVGREZDRxazBTMi1HYnlyYl9VOVptczQwckJMNjhBQllWTUtoSmhQM1M1ZThMbmJad2syQ3dwWTJXdTZNeW9BN3dWMzFwclNQbXNaV0dxNDM1QmtCa0Z3?oc=5",
+          "published": "2026-12-19T06:29:35+00:00"
         }
       ]
     },
@@ -3104,7 +3088,7 @@
     {
       "domain": "thebangladeshtoday.com",
       "status": "seen_in_rss",
-      "article_count": 112,
+      "article_count": 104,
       "sample_articles": [
         {
           "title": "দেশজুড়ে Archives - Page 1380 of 1380 - The Bangladesh Today",
@@ -3160,7 +3144,7 @@
     {
       "domain": "dailycountrytodaybd.com",
       "status": "seen_in_rss",
-      "article_count": 292,
+      "article_count": 122,
       "sample_articles": [
         {
           "title": "Coast Guard seized cement, essentials bound for Myanmar in Hatiya - The Country Today",
